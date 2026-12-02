@@ -30,7 +30,11 @@
 ### github stats
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=ookoukibob&show_icons=true&hide_border=true&theme=tokyonight&bg_color=1a1b27&title_color=bb9af7&icon_color=7aa2f7&text_color=a9b1d6" alt="GitHub stats" />
+  <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/badge/ookoukibob?lang=zh" alt="GitHub Roast 评分徽章" /></a>
+</div>
+
+<div align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=ookoukibob&show_icons=true&hide_rank=true&hide_border=true&theme=tokyonight&bg_color=1a1b27&title_color=bb9af7&icon_color=7aa2f7&text_color=a9b1d6" alt="GitHub stats" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ookoukibob&layout=compact&langs_count=6&hide_border=true&theme=tokyonight&bg_color=1a1b27&title_color=bb9af7&text_color=a9b1d6" alt="Top languages" />
   <br />
   <img src="https://streak-stats.demolab.com?user=ookoukibob&theme=tokyonight&hide_border=true&background=1a1b27&ring=bb9af7&fire=ff9e64&currStreakLabel=bb9af7" alt="GitHub contribution streak" />
