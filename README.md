@@ -28,7 +28,6 @@
 - ⌨️ **[TextDeck](https://github.com/ookoukibob/TextDeck)** — Windows text input via SendInput, virtual HID, and ESP32-S3.
 
 ### github stats
-<a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/badge/ookoukibob?lang=zh" alt="GitHub Roast 评分徽章" /></a>
 
 <div align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=ookoukibob&show_icons=true&hide_border=true&theme=tokyonight&bg_color=1a1b27&title_color=bb9af7&icon_color=7aa2f7&text_color=a9b1d6" alt="GitHub stats" />
