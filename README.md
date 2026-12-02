@@ -23,6 +23,7 @@
 
 ### stuff i've made
 
+- 🧬 **[Neuropharmacology Next](https://github.com/ookoukibob/NeuropharmacologyNext)** — a CNS pharmacology platform that combines molecular-structure-based activity predictions, experimental target evidence, and mechanistic graphs, while keeping predictions, measurements, and hypotheses clearly separated.
 - 🧪 **[Neuropharmacology Sandbox](https://github.com/ookoukibob/Neuropharmacology-Sandbox)** · [Live Demo](https://neuropharmacology-sandbox.pages.dev/) — pharmacology calculations, PK/PD models, and data provenance.
 - 🥁 **[Polyrhythmic Metronome](https://github.com/ookoukibob/polyrhythmic-metronome)** · [Live Demo](https://polyrhythmic-metronome.pages.dev/) — an offline metronome for unreasonable time signatures.
 - ⌨️ **[TextDeck](https://github.com/ookoukibob/TextDeck)** — Windows text input via SendInput, virtual HID, and ESP32-S3.
