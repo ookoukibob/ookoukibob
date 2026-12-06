@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the decorative GitHub profile cards."""
+"""Build the decorative GitHub profile cards, including the contribution heatmap."""
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from html import escape
