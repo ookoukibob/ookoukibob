@@ -1,10 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
-<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#565f89" stroke-opacity=".22"/></pattern><linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bb9af7" stop-opacity=".17"/><stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/></linearGradient></defs>
-<rect width="1200" height="260" rx="18" fill="#1a1b27"/><rect width="1200" height="260" rx="18" fill="url(#grid)"/><rect width="1200" height="260" rx="18" fill="url(#wash)"/>
-<path d="M0 214H1200" stroke="#bb9af7" stroke-opacity=".55"/><path d="M850 0L1040 260M920 0L1110 260" stroke="#7aa2f7" stroke-opacity=".12"/>
-<rect x="48" y="44" width="5" height="146" rx="2.5" fill="#bb9af7"/>
-<text x="82" y="78" fill="#f2a7c5" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="4">PERSONAL INDEX / 2026</text>
-<text x="78" y="151" fill="#c0caf5" font-family="Segoe UI,Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-2">OokoukiBob</text>
-<text x="82" y="187" fill="#a9b1d6" font-family="Segoe UI,Arial,sans-serif" font-size="18">student  /  amateur musician  /  serial tinkerer</text>
-<g transform="translate(1005 112)" fill="none" stroke="#bb9af7" stroke-width="1.5" opacity=".9"><circle r="62" stroke-dasharray="3 7"/><circle r="42" stroke="#7aa2f7" stroke-opacity=".8"/><ellipse rx="62" ry="24" transform="rotate(-35)"/><ellipse rx="62" ry="24" transform="rotate(35)"/><circle r="7" fill="#f2a7c5" stroke="none"/><circle cx="51" cy="-34" r="5" fill="#7aa2f7" stroke="none"/><circle cx="-49" cy="29" r="4" fill="#9ece6a" stroke="none"/></g>
-<text x="82" y="239" fill="#787fa6" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2">PHARMACOLOGY  ·  MUSIC  ·  PROGRAMMING  ·  OCCASIONAL MAHJONG</text><text x="1150" y="239" text-anchor="end" fill="#787fa6" font-family="Consolas,monospace" font-size="12">01—∞</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292">
+<rect width="1200" height="292" rx="14" fill="#16161e" stroke="#565f89" stroke-width="2"/>
+<path d="M14 0H1186A14 14 0 0 1 1200 14V42H0V14A14 14 0 0 1 14 0Z" fill="#24283b"/>
+<circle cx="25" cy="21" r="6" fill="#f7768e"/><circle cx="47" cy="21" r="6" fill="#e0af68"/><circle cx="69" cy="21" r="6" fill="#9ece6a"/>
+<text x="600" y="26" text-anchor="middle" fill="#a9b1d6" font-family="Consolas,monospace" font-size="13">ookouki@github: ~</text>
+<text x="34" y="78" fill="#9ece6a" font-family="Consolas,monospace" font-size="16">ookouki@github</text>
+<text x="183" y="78" fill="#c0caf5" font-family="Consolas,monospace" font-size="16">:</text>
+<text x="195" y="78" fill="#7aa2f7" font-family="Consolas,monospace" font-size="16">~</text>
+<text x="210" y="78" fill="#c0caf5" font-family="Consolas,monospace" font-size="16">$ neofetch</text>
+<g font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#bb9af7">
+<text x="42" y="124">   ██████╗  ██████╗</text><text x="42" y="145">  ██╔═══██╗██╔═══██╗</text><text x="42" y="166">  ██║   ██║██║   ██║</text><text x="42" y="187">  ██║   ██║██║   ██║</text><text x="42" y="208">  ╚██████╔╝╚██████╔╝</text><text x="42" y="229">   ╚═════╝  ╚═════╝</text>
+</g>
+<text x="370" y="119" fill="#f2a7c5" font-family="Consolas,monospace" font-size="24" font-weight="700">OokoukiBob</text>
+<path d="M370 132H1148" stroke="#565f89" stroke-width="1"/>
+<g font-family="Consolas,monospace" font-size="16">
+<text x="370" y="160" fill="#9ece6a">role</text><text x="470" y="160" fill="#c0caf5">student / amateur musician / serial tinkerer</text>
+<text x="370" y="188" fill="#9ece6a">focus</text><text x="470" y="188" fill="#c0caf5">pharmacology · music · programming</text>
+<text x="370" y="216" fill="#9ece6a">status</text><text x="470" y="216" fill="#c0caf5">building things, breaking things, learning</text>
+<text x="370" y="256" fill="#7aa2f7">github.com/ookoukibob</text><text x="690" y="256" fill="#787fa6">[ session: ongoing ]</text>
+</g>
+<text x="34" y="273" fill="#787fa6" font-family="Consolas,monospace" font-size="12">$ _</text>
+</svg>
