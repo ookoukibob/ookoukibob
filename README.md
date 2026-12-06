@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-header.svg" alt="OokoukiBob terminal profile" width="100%" />
+  <img src="assets/profile-header.svg" alt="OokoukiBob — personal profile" width="100%" />
   <br />
   <sub>(￣▽￣)ノ</sub>
   <br /><br />
@@ -7,8 +7,11 @@
   <img src="https://img.shields.io/badge/Python-565f89?style=flat-square&logo=python&logoColor=c0f5" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-565f89?style=flat-square&logo=javascript&logoColor=c0f5" alt="JavaScript" />
   <img src="https://img.shields.io/badge/HTML%20%2F%20CSS-565f89?style=flat-square&logo=html5&logoColor=c0f5" alt="HTML CSS" />
+  <img src="https://img.shields.io/badge/Arduino-414868?style=flat-square&logo=arduino&logoColor=c0f5" alt="Arduino" />
   <img src="https://img.shields.io/badge/ESP32-414868?style=flat-square&logo=espressif&logoColor=9ece6a" alt="ESP32" />
   <img src="https://img.shields.io/badge/STM32-414868?style=flat-square&logo=stmicroelectronics&logoColor=9ece6a" alt="STM32" />
+  <img src="https://img.shields.io/badge/Windows-414868?style=flat-square&logo=windows&logoColor=7aa2f7" alt="Windows" />
+  <img src="https://img.shields.io/badge/Web_Audio-414868?style=flat-square" alt="Web Audio" />
   <img src="https://img.shields.io/badge/Pharmacology-414868?style=flat-square&logoColor=bb9af7" alt="Pharmacology" />
   <img src="https://img.shields.io/badge/Music-414868?style=flat-square&logoColor=ff9e64" alt="Music" />
 </div>
@@ -42,9 +45,36 @@
 
 <h2>02 / PROJECTS</h2>
 
-- 🧪 **[Neuropharmacology Sandbox](https://github.com/ookoukibob/Neuropharmacology-Sandbox)** — Pharmacology calculations, PK/PD models, and data provenance. · [Live demo](https://neuropharmacology-sandbox.pages.dev/)
-- 🥁 **[Polyrhythmic Metronome](https://github.com/ookoukibob/polyrhythmic-metronome)** — An offline metronome for unreasonable time signatures. · [Live demo](https://polyrhythmic-metronome.pages.dev/)
-- ⌨️ **[TextDeck](https://github.com/ookoukibob/TextDeck)** — Windows text input via SendInput, virtual HID, and ESP32-S3.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧪 Neuropharmacology Sandbox</h3>
+      Pharmacology calculations, PK/PD models, and data provenance.
+      <br /><br />
+      <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Source ↗</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🥁 Polyrhythmic Metronome</h3>
+      An offline metronome for unreasonable time signatures.
+      <br /><br />
+      <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Source ↗</a> · <a href="https://polyrhythmic-metronome.pages.dev/">Live demo ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⌨️ TextDeck</h3>
+      Windows text input via SendInput, virtual HID, and ESP32-S3.
+      <br /><br />
+      <a href="https://github.com/ookoukibob/TextDeck">Source ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖥️ PersonalSite</h3>
+      A desktop-inspired personal site with a music player, collection archive, and bilingual interface.
+      <br /><br />
+      <a href="https://github.com/ookoukibob/PersonalSite">Source ↗</a> · <a href="https://ookoukibob.github.io/PersonalSite/">Live site ↗</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
