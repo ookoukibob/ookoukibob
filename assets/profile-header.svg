@@ -16,9 +16,6 @@
     <text x="54" y="208"> ###   ###  #   #  ###    ###   #   #    #    #   #  ###  #   #</text>
   </g>
 
-  <g fill="#565f89" font-size="12">
-    <text x="54" y="246">────────────────────────────────────────────────────────────</text>
-  </g>
   <g font-size="14">
     <text x="650" y="91" fill="#f7768e">ookoukibob</text>
     <text x="650" y="119" fill="#9ece6a">role</text>
@@ -29,8 +26,5 @@
     <text x="748" y="177" fill="#c0caf5">building projects &amp; learning new things</text>
     <text x="650" y="219" fill="#7aa2f7">github.com/ookoukibob</text>
   </g>
-  <text x="54" y="278" fill="#9ece6a" font-size="13">➜</text>
-  <text x="76" y="278" fill="#c0caf5" font-size="13">~</text>
-  <rect x="91" y="266" width="7" height="14" fill="#7aa2f7"/>
 </g>
 </svg>
