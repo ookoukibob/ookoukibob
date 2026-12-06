@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="174" viewBox="0 0 495 174">
+<rect width="495" height="174" rx="10" fill="#1a1b27"/>
+<text x="22" y="30" fill="#bb9af7" font-size="16" font-family="Segoe UI,Arial,sans-serif" font-weight="600">Top Languages</text>
+<text x="22" y="57" fill="#a9b1d6" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="500">TypeScript</text>
+<text x="473" y="57" fill="#a9b1d6" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="400">66.3%</text>
+<rect x="22" y="65" width="451" height="7" rx="3.5" fill="#292e42"/>
+<rect x="22" y="65" width="299.21" height="7" rx="3.5" fill="#bb9af7"/>
+<text x="22" y="76" fill="#a9b1d6" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="500">PowerShell</text>
+<text x="473" y="76" fill="#a9b1d6" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="400">9.4%</text>
+<rect x="22" y="84" width="451" height="7" rx="3.5" fill="#292e42"/>
+<rect x="22" y="84" width="42.28" height="7" rx="3.5" fill="#7aa2f7"/>
+<text x="22" y="95" fill="#a9b1d6" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="500">C++</text>
+<text x="473" y="95" fill="#a9b1d6" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="400">8.9%</text>
+<rect x="22" y="103" width="451" height="7" rx="3.5" fill="#292e42"/>
+<rect x="22" y="103" width="39.92" height="7" rx="3.5" fill="#ff9e64"/>
+<text x="22" y="114" fill="#a9b1d6" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="500">JavaScript</text>
+<text x="473" y="114" fill="#a9b1d6" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="400">8.5%</text>
+<rect x="22" y="122" width="451" height="7" rx="3.5" fill="#292e42"/>
+<rect x="22" y="122" width="38.20" height="7" rx="3.5" fill="#9ece6a"/>
+<text x="22" y="133" fill="#a9b1d6" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="500">Python</text>
+<text x="473" y="133" fill="#a9b1d6" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="400">3.3%</text>
+<rect x="22" y="141" width="451" height="7" rx="3.5" fill="#292e42"/>
+<rect x="22" y="141" width="15.08" height="7" rx="3.5" fill="#7dcfff"/>
+<text x="22" y="152" fill="#a9b1d6" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="500">CSS</text>
+<text x="473" y="152" fill="#a9b1d6" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="400">2.1%</text>
+<rect x="22" y="160" width="451" height="7" rx="3.5" fill="#292e42"/>
+<rect x="22" y="160" width="9.34" height="7" rx="3.5" fill="#f7768e"/>
+<text x="22" y="164" fill="#565f89" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Based on language bytes in owned public repositories</text>
+</svg>
