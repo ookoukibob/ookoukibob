@@ -216,7 +216,10 @@ def generate(data):
     assets.mkdir(exist_ok=True)
     (assets / "github-stats.svg").write_text("\n".join(overview) + "\n", encoding="utf-8")
     (assets / "top-languages.svg").write_text("\n".join(languages) + "\n", encoding="utf-8")
-    activity_path = assets / "activity.svg"\n    if activity_path.exists():\n        activity_path.unlink()\n    (assets / "repo-lines.svg").write_text("\n".join(repo_chart) + "\n", encoding="utf-8")
+    activity_path = assets / "activity.svg"
+    if activity_path.exists():
+        activity_path.unlink()
+    (assets / "repo-lines.svg").write_text("\n".join(repo_chart) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
