@@ -176,8 +176,7 @@ def generate(data):
 
     repository_stats = repository_code_stats(nodes)
     chart_height = max(150, 76 + len(repository_stats) * 27)
-    repo_chart = frame(720, chart_height, "Code by repository")
-    label(680, 34, "non-empty lines", 9, MUTED, 500, "end")
+    repo_chart = frame(720, chart_height, "Repository LOC")
     chart_left, chart_right = 205, 650
     max_lines = max((lines for _, lines in repository_stats), default=1)
     for index, (repo_name, lines) in enumerate(repository_stats):
