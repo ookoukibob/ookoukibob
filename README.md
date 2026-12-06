@@ -16,7 +16,7 @@
 ### bad apple!!
 
 <img src="assets/bad-apple-contribution.gif" alt="Bad Apple animated in a GitHub contribution grid" width="686" />
- 
+
 <sub><a href="https://github.com/ookoukibob/Contribution-Grid-GIF">generator</a></sub>
 
 </div>
@@ -34,12 +34,12 @@
 ### github stats
 
 <div align="center">
-  <img src="assets/github-stats.svg" alt="GitHub stats generated from the GitHub GraphQL API" />
+  <img src="assets/github-stats.svg" alt="GitHub statistics" />
   <br />
-  <img src="assets/top-languages.svg" alt="Top languages in owned public repositories" />
+  <img src="assets/contribution-heatmap.svg" alt="Contribution activity heatmap" />
+  <br />
+  <img src="assets/top-languages.svg" alt="Language distribution" />
 </div>
-
-<sub>Generated from GitHub's API every 6 hours. Contributions cover a rolling 365-day window; language stats reflect owned public repositories.</sub>
 
 <div align="center">
   <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/badge/ookoukibob?lang=zh" alt="GitHub Roast 评分徽章" /></a>
@@ -61,7 +61,4 @@
 
 </div>
 
-
-<div align="center">
-  <sub>(っ˘ω˘ς )</sub>
-</div>
+<div align="center"><sub>(っ˘ω˘ς )</sub></div>
