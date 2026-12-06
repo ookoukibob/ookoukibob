@@ -1,28 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">ookoukibob</title>
-<desc id="desc">Minimal fastfetch-inspired profile with a readable ASCII wordmark.</desc>
-<rect width="1200" height="300" fill="#1a1b26"/>
-<g font-family="Consolas, Menlo, Monaco, monospace">
-  <text x="54" y="48" fill="#9ece6a" font-size="14">ookoukibob@github</text>
-  <text x="210" y="48" fill="#c0caf5" font-size="14">:~$ fastfetch</text>
-  <g fill="#7aa2f7" font-size="11" font-weight="bold" xml:space="preserve">
-    <text x="54" y="108" fill="#7aa2f7">.###.  .###.  #...#  .###.  #...#  #...#  #####  ####.  .###.  ####.</text>
-    <text x="54" y="125" fill="#7aa2f7">#...#  #...#  #..#.  #...#  #...#  #..#.  ..#..  #...#  #...#  #...#</text>
-    <text x="54" y="142" fill="#7aa2f7">#...#  #...#  #.#..  #...#  #...#  #.#..  ..#..  #...#  #...#  #...#</text>
-    <text x="54" y="159" fill="#7aa2f7">#...#  #...#  ##...  #...#  #...#  ##...  ..#..  ####.  #...#  ####.</text>
-    <text x="54" y="176" fill="#7aa2f7">#...#  #...#  #.#..  #...#  #...#  #.#..  ..#..  #...#  #...#  #...#</text>
-    <text x="54" y="193" fill="#7aa2f7">#...#  #...#  #..#.  #...#  #...#  #..#.  ..#..  #...#  #...#  #...#</text>
-    <text x="54" y="210" fill="#7aa2f7">.###.  .###.  #...#  .###.  .###.  #...#  #####  ####.  .###.  ####.</text>
+<title id="title">ookoukibob — terminal profile</title>
+<desc id="desc">A minimal fastfetch-inspired terminal profile with an ASCII wordmark and project information.</desc>
+<rect width="1200" height="300" fill="#111827"/>
+<g font-family="Cascadia Mono, Consolas, Menlo, monospace">
+  <text x="48" y="42" font-size="14" fill="#8be9fd">ookoukibob</text><text x="145" y="42" font-size="14" fill="#cbd5e1">@github</text><text x="215" y="42" font-size="14" fill="#64748b">~</text><text x="232" y="42" font-size="14" fill="#8be9fd">$</text><text x="249" y="42" font-size="14" fill="#e2e8f0">fastfetch</text>
+  <text x="48" y="69" font-size="10" fill="#475569">────────────────────────────────────────────────────────────────────────────</text>
+  <g fill="#7dd3fc" font-size="10.5" font-weight="bold" xml:space="preserve">
+    <text x="48" y="112">▓▓▓▓   ▓▓▓▓   ▓   ▓   ▓▓▓▓   ▓   ▓   ▓   ▓   ▓▓▓▓▓   ▓▓▓▓   ▓▓▓▓   ▓▓▓▓</text>
+    <text x="48" y="126">▓   ▓  ▓   ▓  ▓  ▓   ▓   ▓  ▓   ▓  ▓▓  ▓    ▓     ▓   ▓  ▓   ▓  ▓   ▓</text>
+    <text x="48" y="140">▓   ▓  ▓   ▓  ▓ ▓    ▓   ▓  ▓   ▓  ▓ ▓ ▓    ▓     ▓   ▓  ▓   ▓  ▓   ▓</text>
+    <text x="48" y="154">▓▓▓▓   ▓▓▓▓   ▓▓     ▓   ▓  ▓   ▓  ▓  ▓▓    ▓     ▓▓▓▓   ▓   ▓  ▓▓▓▓</text>
+    <text x="48" y="168">▓   ▓  ▓ ▓    ▓ ▓    ▓   ▓  ▓   ▓  ▓   ▓    ▓     ▓ ▓    ▓   ▓  ▓ ▓</text>
+    <text x="48" y="182">▓   ▓  ▓  ▓   ▓  ▓   ▓   ▓  ▓   ▓  ▓   ▓    ▓     ▓  ▓   ▓   ▓  ▓  ▓</text>
+    <text x="48" y="196">▓   ▓  ▓   ▓  ▓   ▓   ▓▓▓▓   ▓▓▓▓   ▓   ▓   ▓▓▓▓▓  ▓   ▓  ▓▓▓▓   ▓   ▓</text>
   </g>
-  <g font-size="14">
-    <text x="650" y="91" fill="#f7768e">ookoukibob</text>
-    <text x="650" y="119" fill="#9ece6a">role</text>
-    <text x="748" y="119" fill="#c0caf5">student · amateur musician · tinkerer</text>
-    <text x="650" y="148" fill="#9ece6a">interests</text>
-    <text x="748" y="148" fill="#c0caf5">pharmacology / music / programming</text>
-    <text x="650" y="177" fill="#9ece6a">currently</text>
-    <text x="748" y="177" fill="#c0caf5">building projects &amp; learning new things</text>
-    <text x="650" y="219" fill="#7aa2f7">github.com/ookoukibob</text>
+  <text x="48" y="230" font-size="11" fill="#64748b">independent projects · open source · continuous learning</text>
+  <text x="48" y="263" font-size="12" fill="#8be9fd">github.com/ookoukibob</text>
+
+  <g font-size="13.5">
+    <text x="650" y="91" fill="#f9a8d4">ookoukibob@github</text><text x="650" y="110" fill="#64748b">────────────────────────────────────────</text>
+    <text x="650" y="139" fill="#8be9fd">OS</text><text x="770" y="139" fill="#e2e8f0">GitHub Profile</text>
+    <text x="650" y="165" fill="#8be9fd">Projects</text><text x="770" y="165" fill="#e2e8f0">Neuropharmacology Sandbox · TextDeck</text>
+    <text x="650" y="191" fill="#8be9fd">Focus</text><text x="770" y="191" fill="#e2e8f0">pharmacology / programming / music</text>
+    <text x="650" y="217" fill="#8be9fd">Status</text><text x="770" y="217" fill="#e2e8f0">building &amp; experimenting</text>
+    <text x="650" y="263" fill="#64748b">────────────────────────────────────────</text>
   </g>
 </g>
 </svg>
