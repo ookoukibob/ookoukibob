@@ -38,7 +38,7 @@
   <br />
   <img src="assets/top-languages.svg" alt="Language distribution" />
   <br />
-  <img src="assets/activity.svg" alt="Monthly contribution activity" />
+  <img src="assets/repo-lines.svg" alt="Non-empty source lines by repository" />
 </div>
 
 <div align="center">
