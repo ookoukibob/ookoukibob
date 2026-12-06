@@ -76,11 +76,23 @@ def count_file_lines(url):
         return 0
 
 
+EXTENSION_LANGUAGE = {
+    ".py": "Python", ".js": "JavaScript", ".jsx": "JavaScript", ".mjs": "JavaScript", ".cjs": "JavaScript",
+    ".ts": "TypeScript", ".tsx": "TypeScript", ".html": "HTML", ".css": "CSS", ".scss": "CSS",
+    ".sass": "CSS", ".less": "CSS", ".c": "C", ".h": "C", ".cc": "C++", ".cpp": "C++", ".hpp": "C++",
+    ".ino": "C++", ".rs": "Rust", ".go": "Go", ".java": "Java", ".kt": "Kotlin", ".kts": "Kotlin",
+    ".cs": "C#", ".fs": "F#", ".php": "PHP", ".rb": "Ruby", ".swift": "Swift", ".m": "Objective-C",
+    ".mm": "Objective-C++", ".sh": "Shell", ".bash": "Shell", ".zsh": "Shell", ".ps1": "PowerShell",
+    ".bat": "Batch", ".cmd": "Batch", ".sql": "SQL", ".vue": "Vue", ".svelte": "Svelte", ".dart": "Dart",
+    ".lua": "Lua", ".r": "R", ".jl": "Julia", ".ex": "Elixir", ".exs": "Elixir",
+}
+
+
 def repository_loc(repo):
     name = repo["name"]
     branch = (repo.get("defaultBranchRef") or {}).get("name")
     if not branch:
-        return name, 0
+        return name, 0, Counter()
 
     tree_url = (
         f"https://api.github.com/repos/ookoukibob/{quote(name, safe='')}"
@@ -89,42 +101,48 @@ def repository_loc(repo):
     try:
         tree = github_json(tree_url)
     except Exception:
-        return name, 0
+        return name, 0, Counter()
 
     files = []
     for item in tree.get("tree", []):
         if item.get("type") != "blob":
             continue
         path = item["path"]
+        suffix = Path(path).suffix.lower()
         parts = Path(path).parts
         if any(part in IGNORED_DIRS for part in parts[:-1]):
             continue
-        if Path(path).suffix.lower() not in CODE_EXTENSIONS:
-            continue
-        if item.get("size", 0) > 500_000:
+        if suffix not in CODE_EXTENSIONS or item.get("size", 0) > 500_000:
             continue
         if Path(path).name.endswith((".min.js", ".min.css")):
             continue
-        files.append(path)
+        files.append((path, EXTENSION_LANGUAGE[suffix]))
 
     raw_urls = [
         f"https://raw.githubusercontent.com/ookoukibob/{quote(name, safe='')}/"
         f"{quote(branch, safe='')}/{quote(path, safe='/')}"
-        for path in files
+        for path, _ in files
     ]
     with ThreadPoolExecutor(max_workers=12) as pool:
-        line_counts = pool.map(count_file_lines, raw_urls)
-    return name, sum(line_counts)
+        line_counts = list(pool.map(count_file_lines, raw_urls))
+    language_lines = Counter()
+    for (_, language), lines in zip(files, line_counts):
+        language_lines[language] += lines
+    return name, sum(line_counts), language_lines
 
 
 def repository_code_stats(repositories):
     with ThreadPoolExecutor(max_workers=8) as pool:
         results = list(pool.map(repository_loc, repositories))
-    return sorted(
-        ((name, lines) for name, lines in results if lines > 0),
+    language_lines = Counter()
+    for _, _, counts in results:
+        language_lines.update(counts)
+    repository_lines = sorted(
+        ((name, lines) for name, lines, _ in results if lines > 0),
         key=lambda item: item[1],
         reverse=True,
     )
+    return repository_lines, language_lines
 
 
 def label(x, y, value, size=11, color=FG, weight=400, anchor="start"):
@@ -174,7 +192,7 @@ def generate(data):
             overview.append(f'<path d="M{x+116} 53 V98" stroke="{PURPLE}" opacity=".16"/>')
     overview.append("</svg>")
 
-    repository_stats = repository_code_stats(nodes)
+    repository_stats, language_lines = repository_code_stats(nodes)
     chart_height = max(150, 76 + len(repository_stats) * 27)
     repo_chart = frame(720, chart_height, "Repository LOC")
     chart_left, chart_right = 205, 650
@@ -192,22 +210,18 @@ def generate(data):
         repo_chart.append(label(360, 92, "No source files found", 11, MUTED, 500, "middle"))
     repo_chart.append("</svg>")
 
-    language_bytes = Counter()
-    for repo in nodes:
-        for edge in repo["languages"]["edges"]:
-            language_bytes[edge["node"]["name"]] += edge["size"]
-    entries = language_bytes.most_common(7)
-    total_bytes = sum(language_bytes.values()) or 1
+    entries = language_lines.most_common(7)
+    total_lines = sum(language_lines.values()) or 1
     palette = [PURPLE, BLUE, PINK, ORANGE, GREEN, "#7dcfff", "#f7768e"]
     languages = frame(720, 205, "Languages")
     for index, (name, amount) in enumerate(entries):
         y = 67 + index * 18
-        percent = amount / total_bytes * 100
+        percent = amount / total_lines * 100
         languages.extend([
             label(28, y+8, name, 10, FG, 550),
             f'<rect x="150" y="{y-1}" width="500" height="9" rx="4.5" fill="{PANEL}"/>',
             f'<rect x="150" y="{y-1}" width="{max(2, 500*percent/100):.2f}" height="9" rx="4.5" fill="{palette[index]}"/>',
-            label(680, y+8, f"{percent:.1f}%", 9, FG, 500, "end"),
+            label(680, y+8, f"{amount:,}", 9, FG, 500, "end"),
         ])
     languages.append("</svg>")
 
