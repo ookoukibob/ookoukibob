@@ -37,6 +37,8 @@
   <img src="assets/github-stats.svg" alt="GitHub statistics" />
   <br />
   <img src="assets/top-languages.svg" alt="Language distribution" />
+  <br />
+  <img src="assets/activity.svg" alt="Monthly contribution activity" />
 </div>
 
 <div align="center">
