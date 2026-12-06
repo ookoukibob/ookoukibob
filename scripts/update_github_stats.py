@@ -5,6 +5,8 @@ from datetime import datetime, timedelta, timezone
 from html import escape
 import json, os
 from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,7 +22,7 @@ def fetch():
       user(login: "ookoukibob") {
         repositories(first: 100, privacy: PUBLIC, isFork: false, ownerAffiliations: OWNER) {
           totalCount
-          nodes { stargazerCount forkCount languages(first: 10, orderBy: {field: SIZE, direction: DESC}) { edges { size node { name } } } }
+          nodes { name defaultBranchRef { name } stargazerCount forkCount languages(first: 10, orderBy: {field: SIZE, direction: DESC}) { edges { size node { name } } } }
         }
         contributionsCollection(from: "%s", to: "%s") {
           totalCommitContributions totalPullRequestContributions totalIssueContributions
@@ -38,6 +40,91 @@ def fetch():
     if result.get("errors"):
         raise RuntimeError(result["errors"])
     return result["data"]
+
+
+CODE_EXTENSIONS = {
+    ".py", ".js", ".jsx", ".mjs", ".cjs", ".ts", ".tsx", ".html", ".css",
+    ".scss", ".sass", ".less", ".c", ".h", ".cc", ".cpp", ".hpp", ".ino",
+    ".rs", ".go", ".java", ".kt", ".kts", ".cs", ".fs", ".php", ".rb",
+    ".swift", ".m", ".mm", ".sh", ".bash", ".zsh", ".ps1", ".bat", ".cmd",
+    ".sql", ".vue", ".svelte", ".dart", ".lua", ".r", ".jl", ".ex", ".exs",
+}
+IGNORED_DIRS = {
+    ".git", "node_modules", "dist", "build", "coverage", "vendor",
+    ".venv", "venv", "__pycache__", "target", ".next", ".nuxt",
+}
+
+
+def github_json(url):
+    request = Request(url, headers={
+        "Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": "ookoukibob-profile",
+    })
+    with urlopen(request, timeout=30) as response:
+        return json.loads(response.read())
+
+
+def count_file_lines(url):
+    try:
+        request = Request(url, headers={"User-Agent": "ookoukibob-profile"})
+        with urlopen(request, timeout=20) as response:
+            content = response.read().decode("utf-8", errors="replace")
+        return sum(1 for line in content.splitlines() if line.strip())
+    except Exception:
+        return 0
+
+
+def repository_loc(repo):
+    name = repo["name"]
+    branch = (repo.get("defaultBranchRef") or {}).get("name")
+    if not branch:
+        return name, 0
+
+    tree_url = (
+        f"https://api.github.com/repos/ookoukibob/{quote(name, safe='')}"
+        f"/git/trees/{quote(branch, safe='')}?recursive=1"
+    )
+    try:
+        tree = github_json(tree_url)
+    except Exception:
+        return name, 0
+
+    files = []
+    for item in tree.get("tree", []):
+        if item.get("type") != "blob":
+            continue
+        path = item["path"]
+        parts = Path(path).parts
+        if any(part in IGNORED_DIRS for part in parts[:-1]):
+            continue
+        if Path(path).suffix.lower() not in CODE_EXTENSIONS:
+            continue
+        if item.get("size", 0) > 500_000:
+            continue
+        if Path(path).name.endswith((".min.js", ".min.css")):
+            continue
+        files.append(path)
+
+    raw_urls = [
+        f"https://raw.githubusercontent.com/ookoukibob/{quote(name, safe='')}/"
+        f"{quote(branch, safe='')}/{quote(path, safe='/')}"
+        for path in files
+    ]
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        line_counts = pool.map(count_file_lines, raw_urls)
+    return name, sum(line_counts)
+
+
+def repository_code_stats(repositories):
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(pool.map(repository_loc, repositories))
+    return sorted(
+        ((name, lines) for name, lines in results if lines > 0),
+        key=lambda item: item[1],
+        reverse=True,
+    )
 
 
 def label(x, y, value, size=11, color=FG, weight=400, anchor="start"):
@@ -87,52 +174,24 @@ def generate(data):
             overview.append(f'<path d="M{x+116} 53 V98" stroke="{PURPLE}" opacity=".16"/>')
     overview.append("</svg>")
 
-    days = [
-        day
-        for week in contribution["contributionCalendar"]["weeks"]
-        for day in week["contributionDays"]
-    ]
-    days.sort(key=lambda day: day["date"])
-    running_total = 0
-    cumulative = []
-    for day in days:
-        running_total += day["contributionCount"]
-        cumulative.append((day["date"], running_total))
-
-    activity = frame(720, 220, "Activity")
-    left, right, top, bottom = 48, 672, 66, 170
-    max_value = max(running_total, 1)
-    points = []
-    for i, (date, value) in enumerate(cumulative):
-        x = left + (right-left) * i / max(1, len(cumulative)-1)
-        y = bottom - (bottom-top) * value / max_value
-        points.append((x, y))
-
-    for tick in range(4):
-        value = max_value * tick / 3
-        y = bottom - (bottom-top) * tick / 3
-        activity.append(f'<path d="M{left} {y:.1f} H{right}" stroke="{PURPLE}" opacity=".13" stroke-dasharray="2 5"/>')
-        activity.append(label(40, y+3, f"{int(value):,}", 8, MUTED, 400, "end"))
-
-    if points:
-        line = " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
-        area = f"{left},{bottom} " + line + f" {right},{bottom}"
-        activity.append(f'<polygon points="{area}" fill="{PURPLE}" opacity=".10"/>')
-        activity.append(f'<polyline points="{line}" fill="none" stroke="{PINK}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>')
-
-        previous_month = None
-        for i, (date, value) in enumerate(cumulative):
-            month = date[:7]
-            if month != previous_month:
-                x, y = points[i]
-                activity.append(f'<path d="M{x:.1f} {bottom} V{bottom+4}" stroke="{MUTED}" opacity=".7"/>')
-                activity.append(label(x, 194, datetime.strptime(month, "%Y-%m").strftime("%b"), 9, MUTED, 500, "middle"))
-                previous_month = month
-
-        last_x, last_y = points[-1]
-        activity.append(f'<circle cx="{last_x:.1f}" cy="{last_y:.1f}" r="4" fill="{PINK}" stroke="{BG}" stroke-width="2"/>')
-        activity.append(label(670, 55, f"{running_total:,}", 10, PINK, 650, "end"))
-    activity.append("</svg>")
+    repository_stats = repository_code_stats(nodes)
+    chart_height = max(150, 76 + len(repository_stats) * 27)
+    repo_chart = frame(720, chart_height, "Code by repository")
+    label(680, 34, "non-empty lines", 9, MUTED, 500, "end")
+    chart_left, chart_right = 205, 650
+    max_lines = max((lines for _, lines in repository_stats), default=1)
+    for index, (repo_name, lines) in enumerate(repository_stats):
+        y = 60 + index * 27
+        bar_width =  max(2, (chart_right-chart_left) * lines / max_lines)
+        color = [PURPLE, BLUE, PINK, ORANGE, GREEN, "#7dcfff", "#f7768e"][index % 7]
+        repo_label = repo_name if len(repo_name) <= 25 else repo_name[:22] + "..."
+        repo_chart.append(label(25, y+10, repo_label, 10, FG, 550))
+        repo_chart.append(f'<rect x="{chart_left}" y="{y}" width="{chart_right-chart_left}" height="11" rx="5.5" fill="{PANEL}"/>')
+        repo_chart.append(f'<rect x="{chart_left}" y="{y}" width="{bar_width:.2f}" height="11" rx="5.5" fill="{color}"/>')
+        repo_chart.append(label(680, y+10, f"{lines:,}", 9, FG, 500, "end"))
+    if not repository_stats:
+        repo_chart.append(label(360, 92, "No source files found", 11, MUTED, 500, "middle"))
+    repo_chart.append("</svg>")
 
     language_bytes = Counter()
     for repo in nodes:
@@ -157,7 +216,7 @@ def generate(data):
     assets.mkdir(exist_ok=True)
     (assets / "github-stats.svg").write_text("\n".join(overview) + "\n", encoding="utf-8")
     (assets / "top-languages.svg").write_text("\n".join(languages) + "\n", encoding="utf-8")
-    (assets / "activity.svg").write_text("\n".join(activity) + "\n", encoding="utf-8")
+    activity_path = assets / "activity.svg"\n    if activity_path.exists():\n        activity_path.unlink()\n    (assets / "repo-lines.svg").write_text("\n".join(repo_chart) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
