@@ -1,44 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1f2335"/>
-      <stop offset="0.58" stop-color="#24283b"/>
-      <stop offset="1" stop-color="#302d46"/>
-    </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#bb9af7" stop-opacity=".26"/>
-      <stop offset="1" stop-color="#7aa2f7" stop-opacity=".02"/>
-    </linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#bb9af7"/>
-      <stop offset="1" stop-color="#7aa2f7"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
-  <circle cx="1010" cy="110" r="210" fill="url(#glow)"/>
-  <path d="M0 218 C170 185 260 248 420 211 S700 175 840 210 S1080 245 1200 190" fill="none" stroke="#565f89" stroke-opacity=".22" stroke-width="1.5"/>
-  <path d="M0 232 C170 199 260 262 420 225 S700 189 840 224 S1080 259 1200 204" fill="none" stroke="#565f89" stroke-opacity=".16" stroke-width="1"/>
-  <g fill="none" stroke="url(#line)" stroke-width="1.6" opacity=".82">
-    <path d="M850 76 L948 40 L1040 94 L1120 48"/>
-    <path d="M948 40 L960 154 L1060 192 L1120 48"/>
-    <path d="M850 76 L884 174 L960 154"/>
-    <path d="M1040 94 L1060 192"/>
-    <path d="M884 174 L1060 192"/>
-  </g>
-  <g fill="#1f2335" stroke="#bb9af7" stroke-width="2">
-    <circle cx="850" cy="76" r="6"/><circle cx="948" cy="40" r="5"/>
-    <circle cx="1040" cy="94" r="7"/><circle cx="1120" cy="48" r="5"/>
-    <circle cx="884" cy="174" r="5"/><circle cx="960" cy="154" r="7"/>
-    <circle cx="1060" cy="192" r="6"/>
-  </g>
-  <g fill="#7aa2f7" opacity=".7">
-    <circle cx="1010" cy="34" r="2"/><circle cx="1150" cy="130" r="2"/>
-    <circle cx="810" cy="145" r="2"/><circle cx="1100" cy="220" r="2"/>
-  </g>
-  <path d="M64 68 H112" stroke="#9ece6a" stroke-width="3" stroke-linecap="round"/>
-  <text x="64" y="126" fill="#c0caf5" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="4">HELLO, I'M</text>
-  <text x="60" y="184" fill="#f2a7c5" font-family="Segoe UI,Arial,sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5">OokoukiBob</text>
-  <text x="64" y="218" fill="#a9b1d6" font-family="Segoe UI,Arial,sans-serif" font-size="17">pharmacology  ·  music  ·  programming</text>
-  <path d="M64 238 H1136" stroke="#565f89" stroke-opacity=".55" stroke-width="1"/>
-  <text x="1136" y="28" text-anchor="end" fill="#787fa6" font-family="Consolas,monospace" font-size="11" letter-spacing="2">PERSONAL INDEX / 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292">
+<rect width="1200" height="292" rx="14" fill="#16161e" stroke="#565f89" stroke-width="2"/>
+<path d="M14 0H1186A14 14 0 0 1 1200 14V42H0V14A14 14 0 0 1 14 0Z" fill="#24283b"/>
+<circle cx="25" cy="21" r="6" fill="#f7768e"/><circle cx="47" cy="21" r="6" fill="#e0af68"/><circle cx="69" cy="21" r="6" fill="#9ece6a"/>
+<text x="600" y="26" text-anchor="middle" fill="#a9b1d6" font-family="Consolas,monospace" font-size="13">ookouki@github: ~</text>
+<text x="34" y="78" fill="#9ece6a" font-family="Consolas,monospace" font-size="16">ookouki@github</text>
+<text x="183" y="78" fill="#c0caf5" font-family="Consolas,monospace" font-size="16">:</text>
+<text x="195" y="78" fill="#7aa2f7" font-family="Consolas,monospace" font-size="16">~</text>
+<text x="210" y="78" fill="#c0caf5" font-family="Consolas,monospace" font-size="16">$ neofetch</text>
+<g font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#bb9af7">
+<text x="42" y="124">   ██████╗  ██████╗</text><text x="42" y="145">  ██╔═══██╗██╔═══██╗</text><text x="42" y="166">  ██║   ██║██║   ██║</text><text x="42" y="187">  ██║   ██║██║   ██║</text><text x="42" y="208">  ╚██████╔╝╚██████╔╝</text><text x="42" y="229">   ╚═════╝  ╚═════╝</text>
+</g>
+<text x="370" y="119" fill="#f2a7c5" font-family="Consolas,monospace" font-size="24" font-weight="700">OokoukiBob</text>
+<path d="M370 132H1148" stroke="#565f89" stroke-width="1"/>
+<g font-family="Consolas,monospace" font-size="16">
+<text x="370" y="160" fill="#9ece6a">role</text><text x="470" y="160" fill="#c0caf5">student / amateur musician / serial tinkerer</text>
+<text x="370" y="188" fill="#9ece6a">focus</text><text x="470" y="188" fill="#c0caf5">pharmacology · music · programming</text>
+<text x="370" y="216" fill="#9ece6a">status</text><text x="470" y="216" fill="#c0caf5">building things, breaking things, learning</text>
+<text x="370" y="256" fill="#7aa2f7">github.com/ookoukibob</text><text x="690" y="256" fill="#787fa6">[ session: ongoing ]</text>
+</g>
+<text x="34" y="273" fill="#787fa6" font-family="Consolas,monospace" font-size="12">$ _</text>
 </svg>
