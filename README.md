@@ -7,9 +7,9 @@
 <code>pharmacology / music / programming / occasional mahjong</code>
 
 (￣▽￣)ノ
-</div>
 
----
+✦ ───────────────────────────── ✦
+</div>
 
 <div align="center">
 
@@ -19,19 +19,25 @@
 
 <sub><a href="https://github.com/ookoukibob/Contribution-Grid-GIF">generator</a></sub>
 
+✦ ───────────────────────────── ✦
+
 </div>
 
-### research · IN PROGRESS
+<h3 align="center">research · IN PROGRESS</h3>
 
 - 🧬 **[Neuropharmacology Next](https://github.com/ookoukibob/NeuropharmacologyNext)** — a CNS pharmacology platform for exploring molecular activity, target relationships, and mechanistic hypotheses. Built around a **147-target CNS registry** and a ChEMBL-derived dataset of **92,363 activity measurements across 51,116 compounds and 137 targets**. Current predictive models cover **40 targets**; predictions are kept distinct from experimental evidence and hypotheses. External validation remains an open research task.
 
-### stuff i've made
+<div align="center">✦ ───────────────────────────── ✦</div>
+
+<h3 align="center">stuff i've made</h3>
 
 - 🧪 **[Neuropharmacology Sandbox](https://github.com/ookoukibob/Neuropharmacology-Sandbox)** · [Live Demo](https://neuropharmacology-sandbox.pages.dev/) — pharmacology calculations, PK/PD models, and data provenance.
 - 🥁 **[Polyrhythmic Metronome](https://github.com/ookoukibob/polyrhythmic-metronome)** · [Live Demo](https://polyrhythmic-metronome.pages.dev/) — an offline metronome for unreasonable time signatures.
 - ⌨️ **[TextDeck](https://github.com/ookoukibob/TextDeck)** — Windows text input via SendInput, virtual HID, and ESP32-S3.
 
-### stats
+<div align="center">✦ ───────────────────────────── ✦</div>
+
+<h3 align="center">stats</h3>
 
 <div align="center">
   <img src="assets/github-stats.svg" alt="GitHub statistics" />
@@ -47,7 +53,7 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/C%2B%2B-565f89?style=flat-square&logo=cplusplus&logoColor=c0caf5" alt="C++" />
+<img src="https://img.shields.io/badge/C%2B%2B-565f89?style=flat-square&logo=cplusplus&logoColor=c0f5" alt="C++" />
 <img src="https://img.shields.io/badge/Python-565f89?style=flat-square&logo=python&logoColor=c0f5" alt="Python" />
 <img src="https://img.shields.io/badge/JavaScript-565f89?style=flat-square&logo=javascript&logoColor=c0f5" alt="JavaScript" />
 <img src="https://img.shields.io/badge/HTML%20%2F%20CSS-565f89?style=flat-square&logo=html5&logoColor=c0f5" alt="HTML CSS" />
@@ -61,4 +67,10 @@
 
 </div>
 
-<div align="center"><sub>(っ˘ω˘ς )</sub></div>
+<div align="center">
+
+✦ ───────────────────────────── ✦
+
+<sub>(っ˘ω˘ς )</sub>
+
+</div>
