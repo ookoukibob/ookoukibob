@@ -34,7 +34,7 @@ jobs:
           if [[ -n "$(git status --porcelain assets/github-stats.svg assets/top-languages.svg assets/activity.svg assets/repo-lines.svg)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/github-stats.svg assets/top-languages.svg assets/activity.svg
+            git add -A assets/github-stats.svg assets/top-languages.svg assets/activity.svg assets/repo-lines.svg
             git commit -m "chore: refresh GitHub stats cards"
             git pull --rebase origin main
             git push
