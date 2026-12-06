@@ -118,12 +118,11 @@ def write_cards(data):
     languages = language_totals.most_common(6)
     total_bytes = sum(language_totals.values()) or 1
 
-    langs = card_start(495, 174, "Top Languages")
+    langs = card_start(495, 190, "Top Languages")
     if languages:
         y = 57
         bar_x, bar_width = 22, 451
         palette = [PURPLE, BLUE, ORANGE, "#9ece6a", "#7dcfff", "#f7768e"]
-        offset = 0
         for index, (name, amount) in enumerate(languages):
             percentage = amount / total_bytes * 100
             langs.append(svg_text(22, y, name, 11, FG, 500))
@@ -134,7 +133,7 @@ def write_cards(data):
             y += 19
     else:
         langs.append(svg_text(22, 70, "No public language data available", 12))
-    langs.append(svg_text(22, 164, "Based on language bytes in owned public repositories", 8, MUTED))
+    langs.append(svg_text(22, 184, "Based on language bytes in owned public repositories", 8, MUTED))
     langs.append("</svg>")
 
     assets = ROOT / "assets"
