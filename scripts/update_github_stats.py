@@ -211,12 +211,12 @@ def generate(data):
     repo_chart.append("</svg>")
 
     entries = language_lines.most_common(7)
-    total_lines = sum(language_lines.values()) or 1
+    max_lines = max((amount for _, amount in entries), default=1)
     palette = [PURPLE, BLUE, PINK, ORANGE, GREEN, "#7dcfff", "#f7768e"]
     languages = frame(720, 205, "Languages · LOC")
     for index, (name, amount) in enumerate(entries):
         y = 67 + index * 18
-        percent = amount / total_lines * 100
+        percent = amount / max_lines * 100
         languages.extend([
             label(28, y+8, name, 10, FG, 550),
             f'<rect x="150" y="{y-1}" width="500" height="9" rx="4.5" fill="{PANEL}"/>',
