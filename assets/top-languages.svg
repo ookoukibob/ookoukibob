@@ -1,29 +1,135 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="190" viewBox="0 0 495 190">
-<rect width="495" height="190" rx="10" fill="#1a1b27"/>
-<text x="22" y="30" fill="#bb9af7" font-size="16" font-family="Segoe UI,Arial,sans-serif" font-weight="600">Top Languages</text>
-<text x="22" y="57" fill="#a9b1d6" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="500">TypeScript</text>
-<text x="473" y="57" fill="#a9b1d6" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="400">66.3%</text>
-<rect x="22" y="65" width="451" height="7" rx="3.5" fill="#292e42"/>
-<rect x="22" y="65" width="299.21" height="7" rx="3.5" fill="#bb9af7"/>
-<text x="22" y="76" fill="#a9b1d6" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="500">PowerShell</text>
-<text x="473" y="76" fill="#a9b1d6" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="400">9.4%</text>
-<rect x="22" y="84" width="451" height="7" rx="3.5" fill="#292e42"/>
-<rect x="22" y="84" width="42.28" height="7" rx="3.5" fill="#7aa2f7"/>
-<text x="22" y="95" fill="#a9b1d6" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="500">C++</text>
-<text x="473" y="95" fill="#a9b1d6" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="400">8.9%</text>
-<rect x="22" y="103" width="451" height="7" rx="3.5" fill="#292e42"/>
-<rect x="22" y="103" width="39.92" height="7" rx="3.5" fill="#ff9e64"/>
-<text x="22" y="114" fill="#a9b1d6" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="500">JavaScript</text>
-<text x="473" y="114" fill="#a9b1d6" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="400">8.5%</text>
-<rect x="22" y="122" width="451" height="7" rx="3.5" fill="#292e42"/>
-<rect x="22" y="122" width="38.20" height="7" rx="3.5" fill="#9ece6a"/>
-<text x="22" y="133" fill="#a9b1d6" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="500">Python</text>
-<text x="473" y="133" fill="#a9b1d6" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="400">3.3%</text>
-<rect x="22" y="141" width="451" height="7" rx="3.5" fill="#292e42"/>
-<rect x="22" y="141" width="15.08" height="7" rx="3.5" fill="#7dcfff"/>
-<text x="22" y="152" fill="#a9b1d6" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="500">CSS</text>
-<text x="473" y="152" fill="#a9b1d6" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="400">2.1%</text>
-<rect x="22" y="160" width="451" height="7" rx="3.5" fill="#292e42"/>
-<rect x="22" y="160" width="9.34" height="7" rx="3.5" fill="#f7768e"/>
-<text x="22" y="184" fill="#565f89" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Based on language bytes in owned public repositories</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="224" viewBox="0 0 720 224">
+<rect x="1" y="1" width="718" height="222" rx="15" fill="#1a1b27" stroke="#bb9af7" stroke-width="1.5"/>
+<rect x="7" y="7" width="706" height="210" rx="11" fill="none" stroke="#f2a7c5" stroke-opacity=".5" stroke-dasharray="1 5"/>
+<text x="25" y="35" fill="#bb9af7" font-size="17" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="650">languages i keep coming back to</text>
+<g transform="translate(682 27)" fill="#f2a7c5"><path d="M0 0 C-20 -17 -31 -8 -22 5 C-13 13 -5 6 0 0Z"/><path d="M0 0 C20 -17 31 -8 22 5 C13 13 5 6 0 0Z"/><circle r="4" fill="#ffe0ed"/></g>
+<text x="26" y="53" fill="#787fa6" font-size="9" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400">owned public repositories · language bytes</text>
+<circle cx="20" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="20" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="34" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="34" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="48" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="48" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="62" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="62" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="76" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="76" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="90" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="90" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="104" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="104" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="118" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="118" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="132" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="132" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="146" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="146" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="160" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="160" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="174" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="174" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="188" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="188" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="202" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="202" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="216" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="216" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="230" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="230" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="244" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="244" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="258" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="258" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="272" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="272" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="286" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="286" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="300" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="300" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="314" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="314" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="328" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="328" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="342" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="342" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="356" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="356" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="370" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="370" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="384" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="384" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="398" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="398" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="412" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="412" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="426" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="426" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="440" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="440" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="454" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="454" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="468" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="468" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="482" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="482" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="496" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="496" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="510" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="510" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="524" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="524" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="538" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="538" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="552" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="552" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="566" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="566" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="580" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="580" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="594" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="594" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="608" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="608" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="622" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="622" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="636" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="636" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="650" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="650" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="664" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="664" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="678" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="678" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="692" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="692" cy="215" r="1" fill="#f2a7c5"/>
+<circle cx="706" cy="9" r="1" fill="#f2a7c5"/>
+<circle cx="706" cy="215" r="1" fill="#f2a7c5"/>
+<text x="30" y="86" fill="#c0caf5" font-size="10" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="550">TypeScript</text>
+<rect x="155" y="77" width="505" height="9" rx="4.5" fill="#24283b"/>
+<rect x="155" y="77" width="335.04" height="9" rx="4.5" fill="#bb9af7"/>
+<text x="674" y="86" fill="#c0caf5" font-size="9" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="500">66.3%</text>
+<text x="30" y="105" fill="#c0caf5" font-size="10" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="550">PowerShell</text>
+<rect x="155" y="96" width="505" height="9" rx="4.5" fill="#24283b"/>
+<rect x="155" y="96" width="47.34" height="9" rx="4.5" fill="#7aa2f7"/>
+<text x="674" y="105" fill="#c0caf5" font-size="9" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="500">9.4%</text>
+<text x="30" y="124" fill="#c0caf5" font-size="10" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="550">C++</text>
+<rect x="155" y="115" width="505" height="9" rx="4.5" fill="#24283b"/>
+<rect x="155" y="115" width="44.70" height="9" rx="4.5" fill="#f2a7c5"/>
+<text x="674" y="124" fill="#c0caf5" font-size="9" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="500">8.9%</text>
+<text x="30" y="143" fill="#c0caf5" font-size="10" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="550">JavaScript</text>
+<rect x="155" y="134" width="505" height="9" rx="4.5" fill="#24283b"/>
+<rect x="155" y="134" width="42.78" height="9" rx="4.5" fill="#ff9e64"/>
+<text x="674" y="143" fill="#c0caf5" font-size="9" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="500">8.5%</text>
+<text x="30" y="162" fill="#c0caf5" font-size="10" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="550">Python</text>
+<rect x="155" y="153" width="505" height="9" rx="4.5" fill="#24283b"/>
+<rect x="155" y="153" width="16.89" height="9" rx="4.5" fill="#9ece6a"/>
+<text x="674" y="162" fill="#c0caf5" font-size="9" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="500">3.3%</text>
+<text x="30" y="181" fill="#c0caf5" font-size="10" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="550">CSS</text>
+<rect x="155" y="172" width="505" height="9" rx="4.5" fill="#24283b"/>
+<rect x="155" y="172" width="10.46" height="9" rx="4.5" fill="#7dcfff"/>
+<text x="674" y="181" fill="#c0caf5" font-size="9" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="500">2.1%</text>
+<text x="30" y="200" fill="#c0caf5" font-size="10" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="550">C</text>
+<rect x="155" y="191" width="505" height="9" rx="4.5" fill="#24283b"/>
+<rect x="155" y="191" width="5.84" height="9" rx="4.5" fill="#f7768e"/>
+<text x="674" y="200" fill="#c0caf5" font-size="9" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-weight="500">1.2%</text>
 </svg>
