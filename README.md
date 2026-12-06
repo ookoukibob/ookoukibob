@@ -34,24 +34,23 @@
 ### github stats
 
 <div align="center">
+  <img src="assets/github-stats.svg" alt="GitHub stats generated from the GitHub GraphQL API" />
+  <br />
+  <img src="assets/top-languages.svg" alt="Top languages in owned public repositories" />
+</div>
+
+<sub>Generated from GitHub's API every 6 hours. Contributions cover a rolling 365-day window; language stats reflect owned public repositories.</sub>
+
+<div align="center">
   <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/badge/ookoukibob?lang=zh" alt="GitHub Roast 评分徽章" /></a>
 </div>
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=ookoukibob&show_icons=true&hide_rank=true&hide_border=true&theme=tokyonight&bg_color=1a1b27&title_color=bb9af7&icon_color=7aa2f7&text_color=a9b1d6" alt="GitHub stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ookoukibob&layout=compact&langs_count=6&hide_border=true&theme=tokyonight&bg_color=1a1b27&title_color=bb9af7&text_color=a9b1d6" alt="Top languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=ookoukibob&theme=tokyonight&hide_border=true&background=1a1b27&ring=bb9af7&fire=ff9e64&currStreakLabel=bb9af7" alt="GitHub contribution streak" />
-</div>
-
-<sub>Language stats are based on code in public repositories, not a skill ranking. (´・ω・｀)</sub>
-
-<div align="center">
 
 <img src="https://img.shields.io/badge/C%2B%2B-565f89?style=flat-square&logo=cplusplus&logoColor=c0caf5" alt="C++" />
-<img src="https://img.shields.io/badge/Python-565f89?style=flat-square&logo=python&logoColor=c0caf5" alt="Python" />
-<img src="https://img.shields.io/badge/JavaScript-565f89?style=flat-square&logo=javascript&logoColor=c0caf5" alt="JavaScript" />
-<img src="https://img.shields.io/badge/HTML%20%2F%20CSS-565f89?style=flat-square&logo=html5&logoColor=c0caf5" alt="HTML CSS" />
+<img src="https://img.shields.io/badge/Python-565f89?style=flat-square&logo=python&logoColor=c0f5" alt="Python" />
+<img src="https://img.shields.io/badge/JavaScript-565f89?style=flat-square&logo=javascript&logoColor=c0f5" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML%20%2F%20CSS-565f89?style=flat-square&logo=html5&logoColor=c0f5" alt="HTML CSS" />
 <img src="https://img.shields.io/badge/Arduino-414868?style=flat-square&logo=arduino&logoColor=c0f5" alt="Arduino" />
 <img src="https://img.shields.io/badge/ESP32-414868?style=flat-square&logo=espressif&logoColor=9ece6a" alt="ESP32" />
 <img src="https://img.shields.io/badge/STM32-414868?style=flat-square&logo=stmicroelectronics&logoColor=9ece6a" alt="STM32" />
