@@ -45,7 +45,7 @@ def t(x, y, s, size=11, color=FG, weight=400, anchor="start"):
 
 
 def bow(x, y):
-    return f'<g transform="translate({x} {y})" fill="{PINK)"><path d="M0 0 C-20 -17 -31 -8 -22 5 C-13 13 -5 6 0 0Z"/><path d="M0 0 C20 -17 31 -8 22 5 C13 13 5 6 0 0Z"/><circle r="4" fill="#ffe0ed"/></g>'
+    return f'<g transform="translate({x} {y})" fill="{PINK}"><path d="M0 0 C-20 -17 -31 -8 -22 5 C-13 13 -5 6 0 0Z"/><path d="M0 0 C20 -17 31 -8 22 5 C13 13 5 6 0 0Z"/><circle r="4" fill="#ffe0ed"/></g>'
 
 
 def card(w, h, title, subtitle=""):
