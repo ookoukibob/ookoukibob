@@ -213,7 +213,7 @@ def generate(data):
     entries = language_lines.most_common(7)
     total_lines = sum(language_lines.values()) or 1
     palette = [PURPLE, BLUE, PINK, ORANGE, GREEN, "#7dcfff", "#f7768e"]
-    languages = frame(720, 205, "Languages")
+    languages = frame(720, 205, "Languages · LOC")
     for index, (name, amount) in enumerate(entries):
         y = 67 + index * 18
         percent = amount / total_lines * 100
