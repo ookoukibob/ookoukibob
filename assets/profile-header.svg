@@ -1,21 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
 <title id="title">ookoukibob</title>
-<desc id="desc">Minimal terminal-style profile banner with an ASCII wordmark.</desc>
+<desc id="desc">Minimal fastfetch-inspired profile with a readable ASCII wordmark.</desc>
 <rect width="1200" height="300" fill="#1a1b26"/>
 <g font-family="Consolas, Menlo, Monaco, monospace">
   <text x="54" y="48" fill="#9ece6a" font-size="14">ookoukibob@github</text>
   <text x="210" y="48" fill="#c0caf5" font-size="14">:~$ fastfetch</text>
-
-  <g fill="#7aa2f7" font-size="11" font-weight="bold" xml:space="preserve">
-    <text x="54" y="112"> ###   ###  #   #  ###   #   #  #   #  #####  ####   ###   ####</text>
-    <text x="54" y="128">#   # #   # #  #  #   #  #   #  #  #     #    #   # #   # #   #</text>
-    <text x="54" y="144">#   # #   # # #   #   #  #   #  # #      #    #   # #   # #   #</text>
-    <text x="54" y="160">#   # #   # ##    #   #  #   #  ##       #    ####  #   # ####</text>
-    <text x="54" y="176">#   # #   # # #   #   #  #   #  # #      #    # #   #   # # #</text>
-    <text x="54" y="192">#   # #   # #  #  #   #  #   #  #  #     #    #  #  #   # #  #</text>
-    <text x="54" y="208"> ###   ###  #   #  ###    ###   #   #    #    #   #  ###  #   #</text>
-  </g>
-
+    <text x="54" y="108" fill="#7aa2f7">.###...###..#...#..###..#...#.#...#.#####.####...###..####.</text>
+    <text x="54" y="125" fill="#7aa2f7">#...#.#...#.#..#..#...#.#...#.#..#....#...#...#.#...#.#...#</text>
+    <text x="54" y="142" fill="#7aa2f7">#...#.#...#.#.#...#...#.#...#.#.#.....#...#...#.#...#.#...#</text>
+    <text x="54" y="159" fill="#7aa2f7">#...#.#...#.##....#...#.#...#.##......#...####..#...#.####.</text>
+    <text x="54" y="176" fill="#7aa2f7">#...#.#...#.#.#...#...#.#...#.#.#.....#...#...#.#...#.#...#</text>
+    <text x="54" y="193" fill="#7aa2f7">#...#.#...#.#..#..#...#.#...#.#..#....#...#...#.#...#.#...#</text>
+    <text x="54" y="210" fill="#7aa2f7">.###...###..#...#..###...###..#...#.#####.####...###..####.</text>
   <g font-size="14">
     <text x="650" y="91" fill="#f7768e">ookoukibob</text>
     <text x="650" y="119" fill="#9ece6a">role</text>
