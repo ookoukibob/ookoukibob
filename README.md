@@ -48,7 +48,7 @@
 </div>
 
 <div align="center">
-  <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/badge/ookoukibob?lang=zh" alt="GitHub Roast 评分徽章" /></a>
+  <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/card/mini/ookoukibob?theme=dark&v=1796532745968" alt="GitHub Roast 评分徽章" /></a>
 </div>
 
 <div align="center">
