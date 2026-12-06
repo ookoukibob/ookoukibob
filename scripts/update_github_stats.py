@@ -24,7 +24,7 @@ def fetch():
         }
         contributionsCollection(from: "%s", to: "%s") {
           totalCommitContributions totalPullRequestContributions totalIssueContributions
-          contributionCalendar { totalContributions }
+          contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } }
         }
       }
       search(query: "is:pr is:open author:ookoukibob", type: ISSUE, first: 1) { issueCount }
@@ -87,6 +87,32 @@ def generate(data):
             overview.append(f'<path d="M{x+116} 53 V98" stroke="{PURPLE}" opacity=".16"/>')
     overview.append("</svg>")
 
+    monthly = Counter()
+    for week in contribution["contributionCalendar"]["weeks"]:
+        for day in week["contributionDays"]:
+            monthly[day["date"][:7]] += day["contributionCount"]
+    months = sorted(monthly.items())[-12:]
+    activity = frame(720, 220, "Activity")
+    left, right, top, bottom = 48, 672, 66, 170
+    max_value = max((value for _, value in months), default=1) or 1
+    points = []
+    for i, (month, value) in enumerate(months):
+        x = left + (right-left) * i / max(1, len(months)-1)
+        y = bottom - (bottom-top) * value / max_value
+        points.append((x, y))
+    for tick in range(4):
+        y = bottom - (bottom-top) * tick / 3
+        activity.append(f'<path d="M{left} {y:.1f} H{right}" stroke="{PURPLE}" opacity=".13" stroke-dasharray="2 5"/>')
+    if points:
+        coords = " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
+        activity.append(f'<polyline points="{coords}" fill="none" stroke="{PINK}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>')
+        for (x, y), (month, value) in zip(points, months):
+            activity.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" fill="{PURPLE}" stroke="{BG}" stroke-width="1.5"/>')
+            activity.append(label(x, 194, datetime.strptime(month, "%Y-%m").strftime("%b"), 9, MUTED, 500, "middle"))
+    activity.append(label(680, 70, f"{max_value:,}", 8, MUTED, 400, "end"))
+    activity.append(label(680, 169, "0", 8, MUTED, 400, "end"))
+    activity.append("</svg>")
+
     language_bytes = Counter()
     for repo in nodes:
         for edge in repo["languages"]["edges"]:
@@ -110,6 +136,7 @@ def generate(data):
     assets.mkdir(exist_ok=True)
     (assets / "github-stats.svg").write_text("\n".join(overview) + "\n", encoding="utf-8")
     (assets / "top-languages.svg").write_text("\n".join(languages) + "\n", encoding="utf-8")
+    (assets / "activity.svg").write_text("\n".join(activity) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
