@@ -87,30 +87,51 @@ def generate(data):
             overview.append(f'<path d="M{x+116} 53 V98" stroke="{PURPLE}" opacity=".16"/>')
     overview.append("</svg>")
 
-    monthly = Counter()
-    for week in contribution["contributionCalendar"]["weeks"]:
-        for day in week["contributionDays"]:
-            monthly[day["date"][:7]] += day["contributionCount"]
-    months = sorted(monthly.items())[-12:]
+    days = [
+        day
+        for week in contribution["contributionCalendar"]["weeks"]
+        for day in week["contributionDays"]
+    ]
+    days.sort(key=lambda day: day["date"])
+    running_total = 0
+    cumulative = []
+    for day in days:
+        running_total += day["contributionCount"]
+        cumulative.append((day["date"], running_total))
+
     activity = frame(720, 220, "Activity")
     left, right, top, bottom = 48, 672, 66, 170
-    max_value = max((value for _, value in months), default=1) or 1
+    max_value = max(running_total, 1)
     points = []
-    for i, (month, value) in enumerate(months):
-        x = left + (right-left) * i / max(1, len(months)-1)
+    for i, (date, value) in enumerate(cumulative):
+        x = left + (right-left) * i / max(1, len(cumulative)-1)
         y = bottom - (bottom-top) * value / max_value
         points.append((x, y))
+
     for tick in range(4):
+        value = max_value * tick / 3
         y = bottom - (bottom-top) * tick / 3
         activity.append(f'<path d="M{left} {y:.1f} H{right}" stroke="{PURPLE}" opacity=".13" stroke-dasharray="2 5"/>')
+        activity.append(label(40, y+3, f"{int(value):,}", 8, MUTED, 400, "end"))
+
     if points:
-        coords = " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
-        activity.append(f'<polyline points="{coords}" fill="none" stroke="{PINK}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>')
-        for (x, y), (month, value) in zip(points, months):
-            activity.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" fill="{PURPLE}" stroke="{BG}" stroke-width="1.5"/>')
-            activity.append(label(x, 194, datetime.strptime(month, "%Y-%m").strftime("%b"), 9, MUTED, 500, "middle"))
-    activity.append(label(680, 70, f"{max_value:,}", 8, MUTED, 400, "end"))
-    activity.append(label(680, 169, "0", 8, MUTED, 400, "end"))
+        line = " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
+        area = f"{left},{bottom} " + line + f" {right},{bottom}"
+        activity.append(f'<polygon points="{area}" fill="{PURPLE}" opacity=".10"/>')
+        activity.append(f'<polyline points="{line}" fill="none" stroke="{PINK}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>')
+
+        previous_month = None
+        for i, (date, value) in enumerate(cumulative):
+            month = date[:7]
+            if month != previous_month:
+                x, y = points[i]
+                activity.append(f'<path d="M{x:.1f} {bottom} V{bottom+4}" stroke="{MUTED}" opacity=".7"/>')
+                activity.append(label(x, 194, datetime.strptime(month, "%Y-%m").strftime("%b"), 9, MUTED, 500, "middle"))
+                previous_month = month
+
+        last_x, last_y = points[-1]
+        activity.append(f'<circle cx="{last_x:.1f}" cy="{last_y:.1f}" r="4" fill="{PINK}" stroke="{BG}" stroke-width="2"/>')
+        activity.append(label(670, 55, f"{running_total:,}", 10, PINK, 650, "end"))
     activity.append("</svg>")
 
     language_bytes = Counter()
