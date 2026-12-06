@@ -113,13 +113,13 @@
 <text x="200" y="157" fill="#787fa6" font-size="9" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="600">OPEN PRs</text>
 <text x="200" y="184" fill="#bb9af7" font-size="23" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="650">1</text>
 <path d="M385 68 V181" stroke="#bb9af7" opacity=".25"/>
-<circle cx="520" cy="128" r="43" fill="none" stroke="#bb9af7" stroke-width="14" stroke-dasharray="149.06 121.11" stroke-dashoffset="0.00" transform="rotate(-90 520 128)"/>
-<circle cx="520" cy="128" r="43" fill="none" stroke="#7aa2f7" stroke-width="14" stroke-dasharray="33.88 236.30" stroke-dashoffset="-149.06" transform="rotate(-90 520 128)"/>
-<circle cx="520" cy="128" r="43" fill="none" stroke="#ff9e64" stroke-width="14" stroke-dasharray="0.42 269.75" stroke-dashoffset="-182.94" transform="rotate(-90 520 128)"/>
-<text x="520" y="127" fill="#c0caf5" font-size="19" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="650">638</text>
+<circle cx="520" cy="128" r="43" fill="none" stroke="#bb9af7" stroke-width="14" stroke-dasharray="149.44 120.74" stroke-dashoffset="0.00" transform="rotate(-90 520 128)"/>
+<circle cx="520" cy="128" r="43" fill="none" stroke="#7aa2f7" stroke-width="14" stroke-dasharray="33.77 236.40" stroke-dashoffset="-149.44" transform="rotate(-90 520 128)"/>
+<circle cx="520" cy="128" r="43" fill="none" stroke="#ff9e64" stroke-width="14" stroke-dasharray="0.42 269.75" stroke-dashoffset="-183.21" transform="rotate(-90 520 128)"/>
+<text x="520" y="127" fill="#c0caf5" font-size="19" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="650">640</text>
 <text x="520" y="142" fill="#787fa6" font-size="8" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="500">contribs</text>
 <circle cx="610" cy="95" r="4" fill="#bb9af7"/>
-<text x="622" y="98" fill="#c0caf5" font-size="9" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400">commits  352</text>
+<text x="622" y="98" fill="#c0caf5" font-size="9" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400">commits  354</text>
 <circle cx="610" cy="121" r="4" fill="#7aa2f7"/>
 <text x="622" y="124" fill="#c0caf5" font-size="9" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-weight="400">pull requests  80</text>
 <circle cx="610" cy="147" r="4" fill="#ff9e64"/>
