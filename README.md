@@ -31,12 +31,10 @@
 - 🥁 **[Polyrhythmic Metronome](https://github.com/ookoukibob/polyrhythmic-metronome)** · [Live Demo](https://polyrhythmic-metronome.pages.dev/) — an offline metronome for unreasonable time signatures.
 - ⌨️ **[TextDeck](https://github.com/ookoukibob/TextDeck)** — Windows text input via SendInput, virtual HID, and ESP32-S3.
 
-### github stats
+### stats
 
 <div align="center">
   <img src="assets/github-stats.svg" alt="GitHub statistics" />
-  <br />
-  <img src="assets/contribution-heatmap.svg" alt="Contribution activity heatmap" />
   <br />
   <img src="assets/top-languages.svg" alt="Language distribution" />
 </div>
