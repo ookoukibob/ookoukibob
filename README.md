@@ -47,13 +47,15 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td valign="top">
       <h3>🧪 Neuropharmacology Sandbox</h3>
       Pharmacology calculations, PK/PD models, and data provenance.
       <br /><br />
       <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Source ↗</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo ↗</a>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td valign="top">
       <h3>🥁 Polyrhythmic Metronome</h3>
       An offline metronome for unreasonable time signatures.
       <br /><br />
@@ -61,17 +63,11 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td valign="top">
       <h3>⌨️ TextDeck</h3>
       Windows text input via SendInput, virtual HID, and ESP32-S3.
       <br /><br />
       <a href="https://github.com/ookoukibob/TextDeck">Source ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🖥️ PersonalSite</h3>
-      A desktop-inspired personal site with a music player, collection archive, and bilingual interface.
-      <br /><br />
-      <a href="https://github.com/ookoukibob/PersonalSite">Source ↗</a> · <a href="https://ookoukibob.github.io/PersonalSite/">Live site ↗</a>
     </td>
   </tr>
 </table>
