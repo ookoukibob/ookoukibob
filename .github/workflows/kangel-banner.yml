@@ -1,0 +1,66 @@
+name: Build KAngel ASCII banner
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/kangel-banner.yml"
+      - "scripts/build_kangel_banner.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kangel-ascii-banner
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Check out ASCII_Image
+        uses: actions/checkout@v4
+        with:
+          repository: ookoukibob/ASCII_Image
+          ref: main
+          path: ASCII_Image
+          token: ""
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install GUI test dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb fonts-dejavu-core
+          python -m pip install --upgrade pip
+          python -m pip install -e ASCII_Image
+
+      - name: Download KAngel animation
+        run: |
+          curl --fail --location --retry 3 \
+            --user-agent "Mozilla/5.0" \
+            "https://media1.tenor.com/m/_4kIcgDQTK8AAAAd/needy-streamer-overload-dance.gif" \
+            --output /tmp/kangel-source.gif
+          file /tmp/kangel-source.gif
+
+      - name: Exercise desktop GIF import, playback, export and render banner
+        run: xvfb-run -a python scripts/build_kangel_banner.py /tmp/kangel-source.gif
+
+      - name: Publish banner to profile
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/kangel-ascii.gif
+          if git diff --cached --quiet; then
+            echo "Banner is unchanged."
+            exit 0
+          fi
+          git commit -m "Add KAngel animated ASCII profile banner"
+          git push
