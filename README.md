@@ -7,7 +7,21 @@
 ---
 
 <div align="center">
-  <img src="assets/skills-banner.svg" alt="ASCII technology and interests banner" width="100%" />
+
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <br />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
+  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
+  <br />
+  <img src="https://img.shields.io/badge/Web_Audio-6A5ACD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pharmacology-6B8E23?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Music-BA55D3?style=for-the-badge" />
+
 </div>
 
 ---
@@ -27,45 +41,32 @@
   <img src="assets/research-title.svg" alt="01 / RESEARCH" width="100%" />
 </div>
 
-<table>
+<table width="100%">
   <tr>
-    <td width="22%" valign="top">
-      <strong>🧬 <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a></strong>
-      <br /><sub>IN PROGRESS</sub>
+    <td width="50%" valign="top">
+      <h3>🧬 <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a></h3>
+      <sub>IN PROGRESS</sub>
+      <p>A CNS pharmacology platform for exploring molecular activity, target relationships, and mechanistic hypotheses.</p>
+      <p>147-target CNS registry · 92,363 activity measurements · 51,116 compounds · 137 targets · 40 predictive targets</p>
+      <p>Predictions remain distinct from experimental evidence and mechanistic hypotheses. External validation remains an open research task.</p>
+      <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Source ↗</a>
     </td>
-    <td>
-      A CNS pharmacology platform for exploring molecular activity, target relationships, and mechanistic hypotheses. Built around a <strong>147-target CNS registry</strong> and a ChEMBL-derived dataset of <strong>92,363 activity measurements across 51,116 compounds and 137 targets</strong>. Current predictive models cover <strong>40 targets</strong>; predictions are kept distinct from experimental evidence and hypotheses. External validation remains an open research task.
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <img src="assets/projects-title.svg" alt="02 / PROJECTS" width="100%" />
-</div>
-
-<table>
-  <tr>
-    <td valign="top">
-      <h3>🧪 Neuropharmacology Sandbox</h3>
-      Pharmacology calculations, PK/PD models, and data provenance.
-      <br /><br />
-      <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Source ↗</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo ↗</a>
+    <td width="50%" valign="top">
+      <h3>🧪 <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Neuropharmacology Sandbox</a></h3>
+      <p>Pharmacology calculations, PK/PD models, and data provenance.</p>
+      <p><a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Source ↗</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo ↗</a></p>
     </td>
   </tr>
   <tr>
-    <td valign="top">
-      <h3>🥁 Polyrhythmic Metronome</h3>
-      An offline metronome for unreasonable time signatures.
-      <br /><br />
-      <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Source ↗</a> · <a href="https://polyrhythmic-metronome.pages.dev/">Live demo ↗</a>
+    <td width="50%" valign="top">
+      <h3>🥁 <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Polyrhythmic Metronome</a></h3>
+      <p>An offline metronome for unreasonable time signatures.</p>
+      <p><a href="https://github.com/ookoukibob/polyrhythmic-metronome">Source ↗</a> · <a href="https://polyrhythmic-metronome.pages.dev/">Live demo ↗</a></p>
     </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>⌨️ TextDeck</h3>
-      Windows text input via SendInput, virtual HID, and ESP32-S3.
-      <br /><br />
-      <a href="https://github.com/ookoukibob/TextDeck">Source ↗</a>
+    <td width="50%" valign="top">
+      <h3>⌨️ <a href="https://github.com/ookoukibob/TextDeck">TextDeck</a></h3>
+      <p>Windows text input via SendInput, virtual HID, and ESP32-S3.</p>
+      <p><a href="https://github.com/ookoukibob/TextDeck">Source ↗</a></p>
     </td>
   </tr>
 </table>
