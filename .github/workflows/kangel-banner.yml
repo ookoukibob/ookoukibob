@@ -28,6 +28,7 @@ jobs:
           repository: ookoukibob/ASCII_Image
           ref: main
           path: ASCII_Image
+          token: ${{ github.token }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
