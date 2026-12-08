@@ -43,30 +43,51 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h3>🧬 <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a></h3>
-      <sub>IN PROGRESS</sub>
+    <td width="30%" valign="top">
+      <strong>🧬 <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a></strong>
+      <br /><sub>IN PROGRESS</sub>
+    </td>
+    <td width="70%" valign="top">
       <p>A CNS pharmacology platform for exploring molecular activity, target relationships, and mechanistic hypotheses.</p>
       <p>147-target CNS registry · 92,363 activity measurements · 51,116 compounds · 137 targets · 40 predictive targets</p>
       <p>Predictions remain distinct from experimental evidence and mechanistic hypotheses. External validation remains an open research task.</p>
       <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Source ↗</a>
     </td>
-    <td width="50%" valign="top">
-      <h3>🧪 <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Neuropharmacology Sandbox</a></h3>
+  </tr>
+  <tr>
+    <td width="30%" valign="top">
+      <strong>🧪 <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Neuropharmacology Sandbox</a></strong>
+    </td>
+    <td width="70%" valign="top">
       <p>Pharmacology calculations, PK/PD models, and data provenance.</p>
-      <p><a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Source ↗</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo ↗</a></p>
+      <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Source ↗</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo ↗</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+  <img src="assets/projects-title.svg" alt="02 / PROJECTS" width="100%" />
+</div>
+
+<table width="100%">
+  <tr>
+    <td width="30%" valign="top">
+      <strong>🥁 <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Polyrhythmic Metronome</a></strong>
+    </td>
+    <td width="70%" valign="top">
+      <p>An offline metronome for unreasonable time signatures.</p>
+      <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Source ↗</a> · <a href="https://polyrhythmic-metronome.pages.dev/">Live demo ↗</a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🥁 <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Polyrhythmic Metronome</a></h3>
-      <p>An offline metronome for unreasonable time signatures.</p>
-      <p><a href="https://github.com/ookoukibob/polyrhythmic-metronome">Source ↗</a> · <a href="https://polyrhythmic-metronome.pages.dev/">Live demo ↗</a></p>
+    <td width="30%" valign="top">
+      <strong>⌨️ <a href="https://github.com/ookoukibob/TextDeck">TextDeck</a></strong>
     </td>
-    <td width="50%" valign="top">
-      <h3>⌨️ <a href="https://github.com/ookoukibob/TextDeck">TextDeck</a></h3>
+    <td width="70%" valign="top">
       <p>Windows text input via SendInput, virtual HID, and ESP32-S3.</p>
-      <p><a href="https://github.com/ookoukibob/TextDeck">Source ↗</a></p>
+      <a href="https://github.com/ookoukibob/TextDeck">Source ↗</a>
     </td>
   </tr>
 </table>
@@ -77,14 +98,23 @@
   <img src="assets/activity-title.svg" alt="03 / GITHUB ACTIVITY" width="100%" />
 </div>
 
-<div align="center">
-  <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/card/mini/ookoukibob?theme=dark&v=1796532745968" alt="GitHub Roast 评分徽章" /></a>
-  <br /><br />
-  <img src="assets/github-stats.svg" alt="GitHub statistics" width="100%" />
-  <br />
-  <img src="assets/top-languages.svg" alt="Language distribution by lines of code" width="100%" />
-  <br />
-  <img src="assets/repo-lines.svg" alt="Non-empty source lines by repository" width="100%" />
-</div>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="middle" align="center">
+      <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/card/mini/ookoukibob?theme=dark&v=1796532745968" alt="GitHub Roast 评分徽章" width="100%" /></a>
+    </td>
+    <td width="50%" valign="middle" align="center">
+      <img src="assets/github-stats.svg" alt="GitHub statistics" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle" align="center">
+      <img src="assets/top-languages.svg" alt="Language distribution by lines of code" width="100%" />
+    </td>
+    <td width="50%" valign="middle" align="center">
+      <img src="assets/repo-lines.svg" alt="Non-empty source lines by repository" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <div align="center"><sub>✦ &nbsp; (っ˘ω˘ς ) &nbsp; ✦</sub></div>
