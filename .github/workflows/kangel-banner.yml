@@ -12,12 +12,13 @@ permissions:
   contents: write
 
 concurrency:
-  group: kangel-ascii-banner-v3
+  group: kangel-ascii-banner-v4
   cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v4
