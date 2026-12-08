@@ -42,7 +42,8 @@ def main(source_path: str) -> None:
     assert app.after_id is not None, "GIF playback did not schedule its next frame"
     app.stop_video()
 
-    # Exercise the GUI's own animated-GIF export action.
+    # Exercise the GUI's own animated-GIF export action at a compact preview width.
+    app.width_var.set(56)
     gui.filedialog.asksaveasfilename = lambda **_kwargs: str(smoke_output)
     app.export_gif()
     assert smoke_output.is_file(), "GUI export did not create a GIF"
@@ -50,6 +51,7 @@ def main(source_path: str) -> None:
         assert getattr(exported, "n_frames", 1) > 1, "GUI export is not animated"
 
     # Build a wide profile banner from the same character-mapping engine.
+    app.width_var.set(98)
     banner_frames: list[Image.Image] = []
     durations: list[int] = []
     with Image.open(source) as animated:
