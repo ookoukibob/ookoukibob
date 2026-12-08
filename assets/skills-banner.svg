@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="82" viewBox="0 0 900 82">
   <title>skills-banner</title>
   <g fill="#8b949e" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="13.5" text-anchor="middle" xml:space="preserve">
-    <text x="450" y="19">+------------------------------------------------------------------+</text>
-    <text x="450" y="38">| C++ | Python | JavaScript | HTML / CSS                           |</text>
+    <text x="450" y="19">+----------------------------------------------------------------------+</text>
+    <text x="450" y="38">| C++ | Python | JavaScript | HTML / CSS                               |</text>
     <text x="450" y="57">| Arduino | ESP32 | STM32 | Windows | Web Audio | Pharmacology | Music |</text>
-    <text x="450" y="76">+------------------------------------------------------------------+</text>
+    <text x="450" y="76">+----------------------------------------------------------------------+</text>
   </g>
 </svg>
