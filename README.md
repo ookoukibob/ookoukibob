@@ -54,15 +54,6 @@
       <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Source ↗</a>
     </td>
   </tr>
-  <tr>
-    <td width="30%" valign="top">
-      <strong>🧪 <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Neuropharmacology Sandbox</a></strong>
-    </td>
-    <td width="70%" valign="top">
-      <p>Pharmacology calculations, PK/PD models, and data provenance.</p>
-      <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Source ↗</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo ↗</a>
-    </td>
-  </tr>
 </table>
 
 ---
@@ -72,6 +63,15 @@
 </div>
 
 <table width="100%">
+  <tr>
+    <td width="30%" valign="top">
+      <strong>🧪 <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Neuropharmacology Sandbox</a></strong>
+    </td>
+    <td width="70%" valign="top">
+      <p>Pharmacology calculations, PK/PD models, and data provenance.</p>
+      <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Source ↗</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo ↗</a>
+    </td>
+  </tr>
   <tr>
     <td width="30%" valign="top">
       <strong>🥁 <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Polyrhythmic Metronome</a></strong>
@@ -98,23 +98,14 @@
   <img src="assets/activity-title.svg" alt="03 / GITHUB ACTIVITY" width="100%" />
 </div>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="middle" align="center">
-      <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/card/mini/ookoukibob?theme=dark&v=1796532745968" alt="GitHub Roast 评分徽章" width="100%" /></a>
-    </td>
-    <td width="50%" valign="middle" align="center">
-      <img src="assets/github-stats.svg" alt="GitHub statistics" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="middle" align="center">
-      <img src="assets/top-languages.svg" alt="Language distribution by lines of code" width="100%" />
-    </td>
-    <td width="50%" valign="middle" align="center">
-      <img src="assets/repo-lines.svg" alt="Non-empty source lines by repository" width="100%" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/card/mini/ookoukibob?theme=dark&v=1796532745968" alt="GitHub Roast 评分徽章" width="100%" /></a>
+  <br />
+  <img src="assets/github-stats.svg" alt="GitHub statistics" width="100%" />
+  <br />
+  <img src="assets/top-languages.svg" alt="Language distribution by lines of code" width="100%" />
+  <br />
+  <img src="assets/repo-lines.svg" alt="Non-empty source lines by repository" width="100%" />
+</div>
 
 <div align="center"><sub>✦ &nbsp; (っ˘ω˘ς ) &nbsp; ✦</sub></div>
