@@ -39,17 +39,13 @@
 +------------------------------------------------------------------------+
 ```
 
-<table>
-  <tr>
-    <td width="22%" valign="top">
-      <strong>🧬 <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a></strong>
-      <br /><sub>IN PROGRESS</sub>
-    </td>
-    <td>
-      A CNS pharmacology platform for exploring molecular activity, target relationships, and mechanistic hypotheses. Built around a <strong>147-target CNS registry</strong> and a ChEMBL-derived dataset of <strong>92,363 activity measurements across 51,116 compounds and 137 targets</strong>. Current predictive models cover <strong>40 targets</strong>; predictions are kept distinct from experimental evidence and hypotheses. External validation remains an open research task.
-    </td>
-  </tr>
-</table>
+```text
++--[ Neuropharmacology Next ]------------------------------------------+
+| STATUS: IN PROGRESS                                                  |
++-----------------------------------------------------------------------+
+```
+
+A CNS pharmacology platform for exploring molecular activity, target relationships, and mechanistic hypotheses. Built around a **147-target CNS registry** and a ChEMBL-derived dataset of **92,363 activity measurements across 51,116 compounds and 137 targets**. Current predictive models cover **40 targets**; predictions are kept distinct from experimental evidence and hypotheses. External validation remains an open research task.
 
 ```text
 +------------------------------------------------------------------------+
@@ -57,32 +53,29 @@
 +------------------------------------------------------------------------+
 ```
 
-<table>
-  <tr>
-    <td valign="top">
-      <h3>🧪 Neuropharmacology Sandbox</h3>
-      Pharmacology calculations, PK/PD models, and data provenance.
-      <br /><br />
-      <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Source ↗</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>🥁 Polyrhythmic Metronome</h3>
-      An offline metronome for unreasonable time signatures.
-      <br /><br />
-      <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Source ↗</a> · <a href="https://polyrhythmic-metronome.pages.dev/">Live demo ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>⌨️ TextDeck</h3>
-      Windows text input via SendInput, virtual HID, and ESP32-S3.
-      <br /><br />
-      <a href="https://github.com/ookoukibob/TextDeck">Source ↗</a>
-    </td>
-  </tr>
-</table>
+```text
++--[ Neuropharmacology Sandbox ]--------------------------------------+
+```
+
+Pharmacology calculations, PK/PD models, and data provenance.
+
+[Source ↗](https://github.com/ookoukibob/Neuropharmacology-Sandbox) · [Live demo ↗](https://neuropharmacology-sandbox.pages.dev/)
+
+```text
++--[ Polyrhythmic Metronome ]------------------------------------------+
+```
+
+An offline metronome for unreasonable time signatures.
+
+[Source ↗](https://github.com/ookoukibob/polyrhythmic-metronome) · [Live demo ↗](https://polyrhythmic-metronome.pages.dev/)
+
+```text
++--[ TextDeck ]--------------------------------------------------------+
+```
+
+Windows text input via SendInput, virtual HID, and ESP32-S3.
+
+[Source ↗](https://github.com/ookoukibob/TextDeck)
 
 ---
 
