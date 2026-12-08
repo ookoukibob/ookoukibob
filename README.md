@@ -6,18 +6,15 @@
 
 ---
 
-```text
-+------------------------------------------------------------------+
-| C++ | Python | JavaScript | HTML / CSS                           |
-| Arduino | ESP32 | STM32 | Windows | Web Audio | Pharmacology | Music |
-+------------------------------------------------------------------+
-```
+<div align="center">
+  <img src="assets/skills-banner.svg" alt="ASCII technology and interests banner" width="100%" />
+</div>
 
 ---
 
-```text
-+------------------------------ BAD APPLE!! -----------------------+
-```
+<div align="center">
+  <img src="assets/bad-apple-title.svg" alt="BAD APPLE!!" width="100%" />
+</div>
 <div align="center">
   <img src="assets/bad-apple-contribution.gif" alt="Bad Apple animated in a GitHub contribution grid" width="686" />
   <br />
@@ -26,9 +23,9 @@
 
 ---
 
-```text
-+------------------------------ 01 / RESEARCH ---------------------+
-```
+<div align="center">
+  <img src="assets/research-title.svg" alt="01 / RESEARCH" width="100%" />
+</div>
 
 <table>
   <tr>
@@ -42,9 +39,9 @@
   </tr>
 </table>
 
-```text
-+------------------------------ 02 / PROJECTS ---------------------+
-```
+<div align="center">
+  <img src="assets/projects-title.svg" alt="02 / PROJECTS" width="100%" />
+</div>
 
 <table>
   <tr>
@@ -75,9 +72,9 @@
 
 ---
 
-```text
-+-------------------------- 03 / GITHUB ACTIVITY ------------------+
-```
+<div align="center">
+  <img src="assets/activity-title.svg" alt="03 / GITHUB ACTIVITY" width="100%" />
+</div>
 
 <div align="center">
   <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/card/mini/ookoukibob?theme=dark&v=1796532745968" alt="GitHub Roast 评分徽章" /></a>
