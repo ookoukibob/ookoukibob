@@ -39,7 +39,6 @@ def main(source_path: str) -> None:
 
     # Exercise playback scheduling and pause handling in the Tk event loop.
     app.toggle_play()
-    root.update()
     assert app.after_id is not None, "GIF playback did not schedule its next frame"
     app.stop_video()
 
