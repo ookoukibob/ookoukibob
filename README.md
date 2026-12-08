@@ -66,7 +66,7 @@
   <img src="assets/projects-title.svg" alt="02 / PROJECTS" width="100%" />
 </div>
 
-<table width="100%">
+<table width="100%" style="table-layout: fixed;">
   <colgroup>
     <col width="30%" />
     <col width="70%" />
