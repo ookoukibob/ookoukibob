@@ -113,3 +113,5 @@ if __name__ == "__main__":
     if len(sys.argv) != 2:
         raise SystemExit("Usage: build_kangel_banner.py SOURCE.gif")
     main(sys.argv[1])
+
+# Trigger the initial profile-banner build.
