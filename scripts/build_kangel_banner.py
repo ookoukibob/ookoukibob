@@ -5,11 +5,17 @@ import sys
 import tkinter as tk
 from pathlib import Path
 
-from PIL import Image, ImageOps
+from PIL import Image, ImageEnhance, ImageOps
 
 from ascii_image import gui
 from ascii_image.core import _render_rows
 from ascii_image.gui import ASCIIImageApp
+
+
+# A longer dark-to-light ramp preserves more tonal steps than the GUI's
+# compact default ramp. Keep it ASCII-only for predictable monospace output.
+BANNER_CHARSET = "@B%8&WM#*oahkbdpqwmZO0QLCJUYXzcvunxrjft/\\\\|()1{}[]?-_+~<>i!lI;:,\\\"^\x60'. "
+BANNER_COLUMNS = 160
 
 
 def sampled_gif(source: Path, target: Path, max_frames: int) -> None:
@@ -74,7 +80,9 @@ def main(source_path: str) -> None:
         gui_export_frames = getattr(exported, "n_frames", 1)
         assert gui_export_frames >= 2
 
-    # Render a 16:9 animated profile banner with the same glyph/color mapper.
+    # Render a higher-resolution profile banner. The source is enhanced before
+    # character mapping so dark hair/clothes retain separation and skin/highlights
+    # remain readable. Fixed adjustments across frames avoid brightness pumping.
     banner_frames: list[Image.Image] = []
     durations: list[int] = []
     with Image.open(source) as animated:
@@ -85,11 +93,20 @@ def main(source_path: str) -> None:
             duration = max(40, animated.info.get("duration", 80) * step)
             frame = ImageOps.fit(
                 animated.convert("RGBA"),
-                (16 * 94, 9 * 94),
+                (16 * BANNER_COLUMNS, 9 * BANNER_COLUMNS),
                 method=Image.Resampling.LANCZOS,
                 centering=(0.5, 0.46),
             )
-            rows = _render_rows(frame, 94, app.charset_var.get(), app.background)
+            # Lift shadow detail, increase midtone separation, then restore
+            # color intensity. Apply identical settings to every frame.
+            frame = ImageEnhance.Brightness(frame).enhance(1.16)
+            frame = ImageEnhance.Contrast(frame).enhance(1.18)
+            frame = ImageEnhance.Color(frame).enhance(1.14)
+            frame = ImageEnhance.Sharpness(frame).enhance(1.35)
+            gamma = 0.88
+            lut = [round(255 * ((value / 255) ** gamma)) for value in range(256)]
+            frame = frame.point(lut * 3)
+            rows = _render_rows(frame, BANNER_COLUMNS, BANNER_CHARSET, app.background)
             banner_frames.append(app.rows_to_image(rows).convert("RGB"))
             durations.append(duration)
             if len(banner_frames) >= 8:
@@ -114,7 +131,7 @@ def main(source_path: str) -> None:
         banner_count = getattr(result, "n_frames", 1)
         dimensions = result.size
         assert banner_count >= 2
-        assert dimensions[0] >= 650
+        assert dimensions[0] >= 1100
 
     app.close()
     faulthandler.cancel_dump_traceback_later()
