@@ -1,30 +1,66 @@
 ```text
-+------------------------------------------------------------------------+
-|                                                                        |
-|   ___            __              __   __   ____        ____            |
-|  / _ \____  ____/ /_____  __  __/ /__/ /  / __ )____  / __ )           |
-| / / / / __ \/ __  / __ \/ / / / //_/ /  / __  / __ \/ __  |           |
-|/ /_/ / /_/ / /_/ / /_/ / /_/ / ,< / /__/ /_/ / /_/ / /_/ /           |
-|\____/ .___/\__,_/\____/\__,_/_/|_|\____/_____/\____/_____/            |
-|    /_/                                                                 |
-|                                                                        |
-+------------------------------------------------------------------------+
+     .*****************************************************************:
+     *=:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::-#
+     *:...::::::::::::::::::::::::::::::::::::::::::::::::::::::::::...*
+     *:.:===========================================================:::*
+     *:.:=                                                         =:.:*
+     *:.:=                                                         =:.:*
+     *:.:=                                 .           -           =:.:*
+     *:.:=         -**-:      .*#+.       =%#-       :#%#.         =:.:*
+     *:.:=        =@%@@@+     #@%@%#:    -@#%@#:     *@*@#=        =:.:*
+     *:.:=   .    %%:.:*@=   -@+ -+@#    #@:.*%@=   -@# -%@*.      =:.:*
+     *:.:=  -@=  =@=   .%# .-%%.   +@= -*@+   .%%..#%%:  .+@* -    =:.:*
+     *:.:=  :%%%%@#     +@%%@%-     #%#@%+     =@#%@*.     #%*@=   =:.:*
+     *:.:=   :*+=+.      *#*-.      -%%=.       *%#-       :%@#    =:.:*
+     *:.:=                           .           -          .-     =:.:*
+     *:.:=                                                         =:.:*
+     *:.:===========================================================:.:*
+     *:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::*
+     *:.::....................................................:+:.+::+:*
+     #-.::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::-#
+     :#***************************************************************#-
+                                :-----------:
+                                -:::::::::::-.
+                              .---------------.
+                             .-----------------.
+                      =+++++++++++++++++++++++++++++++=
 ```
-<sub>(￣▽￣)ノ</sub>
 
-\`\`\`text
-+--[ SKILLS ]------------------------------------------------------------+
-| C++ | Python | JavaScript | HTML / CSS                                 |
-| Arduino | ESP32 | STM32 | Windows | Web Audio | Pharmacology | Music   |
-+------------------------------------------------------------------------+
-\`\`\`
+<div align="center">
+  <strong>OokoukiBob</strong>
+  <br />
+  <sub>(￣▽￣)ノ</sub>
+</div>
 
 ---
 
-\`\`\`text
-+--[ BAD APPLE!! ]-------------------------------------------------------+
-\`\`\`
+<table>
+  <tr>
+    <td width="18%" valign="middle">
+      <pre>
+      .---.
+     / .-. \
+    | | o | |
+    | |___| |
+     \_____/
+       | |
+      _| |_
+      </pre>
+    </td>
+    <td valign="middle">
+      <strong>SKILLS</strong><br />
+      C++ · Python · JavaScript · HTML / CSS<br />
+      Arduino · ESP32 · STM32 · Windows · Web Audio<br />
+      Pharmacology · Music
+    </td>
+  </tr>
+</table>
+
+---
+
 <div align="center">
+  <strong>BAD APPLE!!</strong>
+  <br />
   <img src="assets/bad-apple-contribution.gif" alt="Bad Apple animated in a GitHub contribution grid" width="686" />
   <br />
   <sub><a href="https://github.com/ookoukibob/Contribution-Grid-GIF">made with Contribution-Grid-GIF</a></sub>
@@ -32,55 +68,92 @@
 
 ---
 
-\`\`\`text
-+--[ 01 / RESEARCH ]-----------------------------------------------------+
-| [NPN] Neuropharmacology Next                            IN PROGRESS   |
-+------------------------------------------------------------------------+
-\`\`\`
+## 01 / RESEARCH
 
-A CNS pharmacology platform for exploring molecular activity, target relationships, and mechanistic hypotheses. Built around a **147-target CNS registry** and a ChEMBL-derived dataset of **92,363 activity measurements across 51,116 compounds and 137 targets**. Current predictive models cover **40 targets**; predictions are kept distinct from experimental evidence and hypotheses. External validation remains an open research task.
-
-[Neuropharmacology Next](https://github.com/ookoukibob/NeuropharmacologyNext)
-
-\`\`\`text
-+--[ 02 / PROJECTS ]-----------------------------------------------------+
-|                                                                        |
-| [01] NEUROPHARMACOLOGY SANDBOX                                         |
-| [02] POLYRHYTHMIC METRONOME                                            |
-| [03] TEXTDECK                                                          |
-|                                                                        |
-+------------------------------------------------------------------------+
-\`\`\`
-
-\`\`\`text
-+--[ 01 / NEUROPHARMACOLOGY SANDBOX ]------------------------------------+
-\`\`\`
-
-Pharmacology calculations, PK/PD models, and data provenance.
-
-[Source ↗](https://github.com/ookoukibob/Neuropharmacology-Sandbox) · [Live demo ↗](https://neuropharmacology-sandbox.pages.dev/)
-
-\`\`\`text
-+--[ 02 / POLYRHYTHMIC METRONOME ]---------------------------------------+
-\`\`\`
-
-An offline metronome for unreasonable time signatures.
-
-[Source ↗](https://github.com/ookoukibob/polyrhythmic-metronome) · [Live demo ↗](https://polyrhythmic-metronome.pages.dev/)
-
-\`\`\`text
-+--[ 03 / TEXTDECK ]-----------------------------------------------------+
-\`\`\`
-
-Windows text input via SendInput, virtual HID, and ESP32-S3.
-
-[Source ↗](https://github.com/ookoukibob/TextDeck)
+<table>
+  <tr>
+    <td width="22%" valign="top">
+      <pre>
+        .---.
+       /     \
+      |  N   |
+       \     /
+        '---'
+          |
+      .---+---.
+     /    |    \
+    *     *     *
+      </pre>
+      <strong><a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a></strong>
+      <br /><sub>IN PROGRESS</sub>
+    </td>
+    <td>
+      A CNS pharmacology platform for exploring molecular activity, target relationships, and mechanistic hypotheses. Built around a <strong>147-target CNS registry</strong> and a ChEMBL-derived dataset of <strong>92,363 activity measurements across 51,116 compounds and 137 targets</strong>. Current predictive models cover <strong>40 targets</strong>; predictions are kept distinct from experimental evidence and hypotheses. External validation remains an open research task.
+    </td>
+  </tr>
+</table>
 
 ---
 
-\`\`\`text
-+--[ 03 / GITHUB ACTIVITY ]----------------------------------------------+
-\`\`\`
+## 02 / PROJECTS
+
+<table>
+  <tr>
+    <td width="22%" valign="top">
+      <pre>
+       .--.
+      /    \
+     | () ()|
+      \  ^ /
+       ||||
+      /____\
+      </pre>
+    </td>
+    <td valign="top">
+      <strong>Neuropharmacology Sandbox</strong><br />
+      Pharmacology calculations, PK/PD models, and data provenance.
+      <br /><br />
+      <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Source ↗</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <pre>
+        .  .  .
+      .  \ | /  .
+        -- * --
+      .  / | \  .
+        '  '  '
+      </pre>
+    </td>
+    <td valign="top">
+      <strong>Polyrhythmic Metronome</strong><br />
+      An offline metronome for unreasonable time signatures.
+      <br /><br />
+      <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Source ↗</a> · <a href="https://polyrhythmic-metronome.pages.dev/">Live demo ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <pre>
+      .-+-+-+-+-.
+      |Q|W|E|R|T|
+      '-+-+-+-+-'
+       |_______|
+      </pre>
+    </td>
+    <td valign="top">
+      <strong>TextDeck</strong><br />
+      Windows text input via SendInput, virtual HID, and ESP32-S3.
+      <br /><br />
+      <a href="https://github.com/ookoukibob/TextDeck">Source ↗</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 03 / GITHUB ACTIVITY
 
 <div align="center">
   <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/card/mini/ookoukibob?theme=dark&v=1796532745968" alt="GitHub Roast 评分徽章" /></a>
