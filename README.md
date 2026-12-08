@@ -41,7 +41,7 @@
   <img src="assets/research-title.svg" alt="01 / RESEARCH" width="100%" />
 </div>
 
-<table width="100%">
+<table width="100%" style="table-layout: fixed;">
   <colgroup>
     <col width="30%" />
     <col width="70%" />
@@ -50,12 +50,12 @@
     <td width="30%" valign="top">
       <strong>🧬 <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a></strong>
       <br /><sub>IN PROGRESS</sub>
+      <br /><a href="https://github.com/ookoukibob/NeuropharmacologyNext">Source ↗</a>
     </td>
     <td width="70%" valign="top">
       <p>A CNS pharmacology platform for exploring molecular activity, target relationships, and mechanistic hypotheses.</p>
       <p>147-target CNS registry · 92,363 activity measurements · 51,116 compounds · 137 targets · 40 predictive targets</p>
       <p>Predictions remain distinct from experimental evidence and mechanistic hypotheses. External validation remains an open research task.</p>
-      <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Source ↗</a>
     </td>
   </tr>
 </table>
@@ -74,28 +74,30 @@
   <tr>
     <td width="30%" valign="top">
       <strong>🧪 <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Neuropharmacology Sandbox</a></strong>
+      <br /><a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Source ↗</a>
+      <br /><a href="https://neuropharmacology-sandbox.pages.dev/">Live demo ↗</a>
     </td>
     <td width="70%" valign="top">
       <p>Pharmacology calculations, PK/PD models, and data provenance.</p>
-      <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Source ↗</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo ↗</a>
     </td>
   </tr>
   <tr>
     <td width="30%" valign="top">
       <strong>🥁 <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Polyrhythmic Metronome</a></strong>
+      <br /><a href="https://github.com/ookoukibob/polyrhythmic-metronome">Source ↗</a>
+      <br /><a href="https://polyrhythmic-metronome.pages.dev/">Live demo ↗</a>
     </td>
     <td width="70%" valign="top">
       <p>An offline metronome for unreasonable time signatures.</p>
-      <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Source ↗</a> · <a href="https://polyrhythmic-metronome.pages.dev/">Live demo ↗</a>
     </td>
   </tr>
   <tr>
     <td width="30%" valign="top">
       <strong>⌨️ <a href="https://github.com/ookoukibob/TextDeck">TextDeck</a></strong>
+      <br /><a href="https://github.com/ookoukibob/TextDeck">Source ↗</a>
     </td>
     <td width="70%" valign="top">
       <p>Windows text input via SendInput, virtual HID, and ESP32-S3.</p>
-      <a href="https://github.com/ookoukibob/TextDeck">Source ↗</a>
     </td>
   </tr>
 </table>
