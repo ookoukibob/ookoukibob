@@ -40,10 +40,12 @@
 ```
 
 ```text
-+--[ Neuropharmacology Next ]------------------------------------------+
++--[ RESEARCH ]--------------------------------------------------------+
 | STATUS: IN PROGRESS                                                  |
 +-----------------------------------------------------------------------+
 ```
+
+**[Neuropharmacology Next](https://github.com/ookoukibob/NeuropharmacologyNext)**
 
 A CNS pharmacology platform for exploring molecular activity, target relationships, and mechanistic hypotheses. Built around a **147-target CNS registry** and a ChEMBL-derived dataset of **92,363 activity measurements across 51,116 compounds and 137 targets**. Current predictive models cover **40 targets**; predictions are kept distinct from experimental evidence and hypotheses. External validation remains an open research task.
 
