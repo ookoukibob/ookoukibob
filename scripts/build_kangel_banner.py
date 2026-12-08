@@ -19,6 +19,26 @@ def main(source_path: str) -> None:
     output = Path("assets/kangel-ascii.gif")
     output.parent.mkdir(parents=True, exist_ok=True)
     smoke_output = Path("/tmp/ascii-image-gui-export.gif")
+    smoke_source = Path("/tmp/kangel-gui-smoke.gif")
+    with Image.open(source) as original:
+        total = getattr(original, "n_frames", 1)
+        sample_step = max(1, round(total / 10))
+        smoke_frames, smoke_durations = [], []
+        for frame_index in range(0, total, sample_step):
+            original.seek(frame_index)
+            smoke_frames.append(original.convert("RGBA").copy())
+            smoke_durations.append(
+                sum(
+                    max(1, original.info.get("duration", 80))
+                    for _ in range(sample_step)
+                )
+            )
+            if len(smoke_frames) >= 10:
+                break
+        smoke_frames[0].save(
+            smoke_source, save_all=True, append_images=smoke_frames[1:],
+            duration=smoke_durations, loop=0, disposal=2
+        )
 
     root = tk.Tk()
     root.withdraw()
@@ -26,7 +46,7 @@ def main(source_path: str) -> None:
     app.width_var.set(98)
 
     # Exercise the actual desktop file-open path, not a parallel converter.
-    gui.filedialog.askopenfilename = lambda **_kwargs: str(source)
+    gui.filedialog.askopenfilename = lambda **_kwargs: str(smoke_source)
     app.open_file()
     assert app.kind == "gif", f"GUI classified input as {app.kind!r}"
     assert app.gif_frames_total > 1, "The source is not animated"
