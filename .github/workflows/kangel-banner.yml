@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: kangel-ascii-banner-v6
+  group: kangel-ascii-banner-v7
   cancel-in-progress: true
 
 jobs:
