@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/kangel-ascii.gif" alt="KAngel rendered as animated colored ASCII art with ASCII_Image" width="100%" />
   <br />
-  <sub>超天酱 / KAngel · rendered with <a href="https://github.com/ookoukibob/ASCII_Image">ASCII_Image</a> · source animation: <a href="https://tenor.com/view/needy-streamer-overload-dance-dancing-dancing-girl-kangel-gif-24983441">Tenor</a></sub>
+  <sub>rendered with <a href="https://github.com/ookoukibob/ASCII_Image">ASCII_Image</a> · source animation: <a href="https://tenor.com/view/needy-streamer-overload-dance-dancing-dancing-girl-kangel-gif-24983441">Tenor</a></sub>
 </div>
 
 ---
@@ -32,7 +32,7 @@
 <div align="center">
   <img src="assets/bad-apple-contribution.gif" alt="Bad Apple animated in a GitHub contribution grid" width="686" />
   <br />
-  <sub><a href="https://github.com/ookoukibob/Contribution-Grid-GIF">made with Contribution-Grid-GIF</a></sub>
+  <sub>made with <a href="https://github.com/ookoukibob/Contribution-Grid-GIF">Contribution-Grid-GIF</a></sub>
 </div>
 
 ---
