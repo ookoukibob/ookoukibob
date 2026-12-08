@@ -42,6 +42,10 @@
 </div>
 
 <table width="100%">
+  <colgroup>
+    <col width="30%" />
+    <col width="70%" />
+  </colgroup>
   <tr>
     <td width="30%" valign="top">
       <strong>🧬 <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a></strong>
@@ -63,6 +67,10 @@
 </div>
 
 <table width="100%">
+  <colgroup>
+    <col width="30%" />
+    <col width="70%" />
+  </colgroup>
   <tr>
     <td width="30%" valign="top">
       <strong>🧪 <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Neuropharmacology Sandbox</a></strong>
@@ -98,14 +106,27 @@
   <img src="assets/activity-title.svg" alt="03 / GITHUB ACTIVITY" width="100%" />
 </div>
 
-<div align="center">
-  <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/card/mini/ookoukibob?theme=dark&v=1796532745968" alt="GitHub Roast 评分徽章" width="100%" /></a>
-  <br />
-  <img src="assets/github-stats.svg" alt="GitHub statistics" width="100%" />
-  <br />
-  <img src="assets/top-languages.svg" alt="Language distribution by lines of code" width="100%" />
-  <br />
-  <img src="assets/repo-lines.svg" alt="Non-empty source lines by repository" width="100%" />
-</div>
+<table width="70%" align="center">
+  <tr>
+    <td align="center">
+      <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/card/mini/ookoukibob?theme=dark&v=1796532745968" alt="GitHub Roast 评分徽章" width="100%" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="assets/github-stats.svg" alt="GitHub statistics" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="assets/top-languages.svg" alt="Language distribution by lines of code" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="assets/repo-lines.svg" alt="Non-empty source lines by repository" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <div align="center"><sub>✦ &nbsp; (っ˘ω˘ς ) &nbsp; ✦</sub></div>
