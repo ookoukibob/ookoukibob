@@ -48,6 +48,10 @@ def main(source_path: str) -> None:
     root = tk.Tk()
     root.withdraw()
     app = ASCIIImageApp(root)
+    def fail_dialog(title, message):
+        raise RuntimeError(f"{title}: {message}")
+    gui.messagebox.showerror = fail_dialog
+    gui.messagebox.showinfo = fail_dialog
     app.width_var.set(32)
     gui.filedialog.askopenfilename = lambda **_kwargs: str(smoke_source)
     app.open_file()
@@ -75,7 +79,7 @@ def main(source_path: str) -> None:
     durations: list[int] = []
     with Image.open(source) as animated:
         total = getattr(animated, "n_frames", 1)
-        step = max(1, (total + 11) // 12)
+        step = max(1, (total + 7) // 8)
         for frame_index in range(0, total, step):
             animated.seek(frame_index)
             duration = max(40, animated.info.get("duration", 80) * step)
@@ -88,7 +92,7 @@ def main(source_path: str) -> None:
             rows = _render_rows(frame, 94, app.charset_var.get(), app.background)
             banner_frames.append(app.rows_to_image(rows).convert("RGB"))
             durations.append(duration)
-            if len(banner_frames) >= 12:
+            if len(banner_frames) >= 8:
                 break
 
     if len(banner_frames) < 2:
