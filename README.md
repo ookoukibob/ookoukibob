@@ -1,35 +1,37 @@
-<div align="center">
-  <img src="assets/profile-header.svg" alt="OokoukiBob — personal profile" width="100%" />
-  <br />
-  <sub>(￣▽￣)ノ</sub>
-  <br /><br />
-  <img src="https://img.shields.io/badge/C%2B%2B-565f89?style=flat-square&logo=cplusplus&logoColor=c0f5" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-565f89?style=flat-square&logo=python&logoColor=c0f5" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-565f89?style=flat-square&logo=javascript&logoColor=c0f5" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML%20%2F%20CSS-565f89?style=flat-square&logo=html5&logoColor=c0f5" alt="HTML CSS" />
-  <img src="https://img.shields.io/badge/Arduino-414868?style=flat-square&logo=arduino&logoColor=c0f5" alt="Arduino" />
-  <img src="https://img.shields.io/badge/ESP32-414868?style=flat-square&logo=espressif&logoColor=9ece6a" alt="ESP32" />
-  <img src="https://img.shields.io/badge/STM32-414868?style=flat-square&logo=stmicroelectronics&logoColor=9ece6a" alt="STM32" />
-  <img src="https://img.shields.io/badge/Windows-414868?style=flat-square&logo=windows&logoColor=7aa2f7" alt="Windows" />
-  <img src="https://img.shields.io/badge/Web_Audio-414868?style=flat-square" alt="Web Audio" />
-  <img src="https://img.shields.io/badge/Pharmacology-414868?style=flat-square&logoColor=bb9af7" alt="Pharmacology" />
-  <img src="https://img.shields.io/badge/Music-414868?style=flat-square&logoColor=ff9e64" alt="Music" />
-</div>
+```text
+  ___            __              __   __   ____        ____
+ / _ \____  ____/ /_____  __  __/ /__/ /  / __ )____  / __ )
+/ / / / __ \/ __  / __ \/ / / / //_/ /  / __  / __ \/ __  |
+/ /_/ / /_/ / /_/ / /_/ / /_/ / ,< / /__/ /_/ / /_/ / /_/ /
+\____/ .___/\__,_/\____/\__,_/_/|_|\____/_____/\____/_____/
+    /_/
+```
+
+<sub>(￣▽￣)ノ</sub>
+
+```text
++------------------------------------------------------------------+
+| C++ | Python | JavaScript | HTML / CSS                           |
+| Arduino | ESP32 | STM32 | Windows | Web Audio | Pharmacology | Music |
++------------------------------------------------------------------+
+```
 
 ---
 
+```text
++------------------------------ BAD APPLE!! -----------------------+
+```
 <div align="center">
-
-  <h2>✦ BAD APPLE!! ✦</h2>
   <img src="assets/bad-apple-contribution.gif" alt="Bad Apple animated in a GitHub contribution grid" width="686" />
   <br />
   <sub><a href="https://github.com/ookoukibob/Contribution-Grid-GIF">made with Contribution-Grid-GIF</a></sub>
-
 </div>
 
 ---
 
-<h2>01 / RESEARCH</h2>
+```text
++------------------------------ 01 / RESEARCH ---------------------+
+```
 
 <table>
   <tr>
@@ -43,7 +45,9 @@
   </tr>
 </table>
 
-<h2>02 / PROJECTS</h2>
+```text
++------------------------------ 02 / PROJECTS ---------------------+
+```
 
 <table>
   <tr>
@@ -74,7 +78,9 @@
 
 ---
 
-<h2>03 / GITHUB ACTIVITY</h2>
+```text
++-------------------------- 03 / GITHUB ACTIVITY ------------------+
+```
 
 <div align="center">
   <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/card/mini/ookoukibob?theme=dark&v=1796532745968" alt="GitHub Roast 评分徽章" /></a>
