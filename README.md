@@ -1,3 +1,11 @@
+<div align="center">
+  <img src="assets/kangel-ascii.gif" alt="KAngel rendered as animated colored ASCII art with ASCII_Image" width="100%" />
+  <br />
+  <sub>超天酱 / KAngel · rendered with <a href="https://github.com/ookoukibob/ASCII_Image">ASCII_Image</a> · source animation: <a href="https://tenor.com/view/needy-streamer-overload-dance-dancing-dancing-girl-kangel-gif-24983441">Tenor</a></sub>
+</div>
+
+---
+
 ```text
 +------------------------------------------------------------------+
 | C++ | Python | JavaScript | HTML / CSS                           |
