@@ -42,6 +42,9 @@
 </div>
 
 <table width="100%" style="width: 100%; min-width: 100%; table-layout: fixed;">
+  <tr>
+    <td colspan="2"><img src="assets/table-width.svg" width="900" height="1" alt="" /></td>
+  </tr>
   <colgroup>
     <col width="30%" />
     <col width="70%" />
@@ -67,6 +70,9 @@
 </div>
 
 <table width="100%" style="width: 100%; min-width: 100%; table-layout: fixed;">
+  <tr>
+    <td colspan="2"><img src="assets/table-width.svg" width="900" height="1" alt="" /></td>
+  </tr>
   <colgroup>
     <col width="30%" />
     <col width="70%" />
