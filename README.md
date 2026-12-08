@@ -1,66 +1,48 @@
 ```text
-     .*****************************************************************:
-     *=:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::-#
-     *:...::::::::::::::::::::::::::::::::::::::::::::::::::::::::::...*
-     *:.:===========================================================:::*
-     *:.:=                                                         =:.:*
-     *:.:=                                                         =:.:*
-     *:.:=                                 .           -           =:.:*
-     *:.:=         -**-:      .*#+.       =%#-       :#%#.         =:.:*
-     *:.:=        =@%@@@+     #@%@%#:    -@#%@#:     *@*@#=        =:.:*
-     *:.:=   .    %%:.:*@=   -@+ -+@#    #@:.*%@=   -@# -%@*.      =:.:*
-     *:.:=  -@=  =@=   .%# .-%%.   +@= -*@+   .%%..#%%:  .+@* -    =:.:*
-     *:.:=  :%%%%@#     +@%%@%-     #%#@%+     =@#%@*.     #%*@=   =:.:*
-     *:.:=   :*+=+.      *#*-.      -%%=.       *%#-       :%@#    =:.:*
-     *:.:=                           .           -          .-     =:.:*
-     *:.:=                                                         =:.:*
-     *:.:===========================================================:.:*
-     *:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::*
-     *:.::....................................................:+:.+::+:*
-     #-.::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::-#
-     :#***************************************************************#-
-                                :-----------:
-                                -:::::::::::-.
-                              .---------------.
-                             .-----------------.
-                      =+++++++++++++++++++++++++++++++=
+                 .-''''-.                         .-''''-.
+              .-'  .--.  '-.                   .-'  .--.  '-.
+            .'    /    \\    '.               .'    /    \\    '.
+           /     / .--. \\     \\             /     / .--. \\     \\
+          ;     / /    \\ \\     ;           ;     / /    \\ \\     ;
+          |    | | .--. | |    |           |    | | .--. | |    |
+          |    | |(o  o)| |    |           |    | |(o  o)| |    |
+          ;     \\ \\ -- / /     ;           ;     \\ \\ -- / /     ;
+           \\     '.___.'      /             \\      '.___.'     /
+            '.      |       .'               '.       |      .'
+              '-.___|___.-'                     '-.___|___.-'
+                    /|\\                               /|\\
+             .-----' | '-----.                 .-----' | '-----.
+          .-'        |        '-.           .-'        |        '-.
+        .'       .-''''''-.       '.       .'       .-''''''-.       '.
+       /       .'  .-==-.  '.       \\     /       .'  .-==-.  '.       \\
+      ;       /   /  __  \\   \\       ;   ;       /   /  __  \\   \\       ;
+      |      |   |  /  \\  |   |      |   |      |   |  /  \\  |   |      |
+      |      |   | | () | |   |      |   |      |   | | () | |   |      |
+      ;       \\   \\ \\__/ /   /       ;   ;       \\   \\ \\__/ /   /       ;
+       \\       '.  '----'  .'       /     \\       '.  '----'  .'       /
+        '.       '-.____.-'       .'       '.       '-.____.-'       .'
+          '-._                 _.-'           '-._                 _.-'
+               '---._______.---'                   '---._______.---'
+
+                 . . .  CHO-TEN CHAN  . . .
+             SUPER CUTE INTERNET ANGEL / KANGEL
 ```
 
-<div align="center">
-  <strong>OokoukiBob</strong>
-  <br />
-  <sub>(￣▽￣)ノ</sub>
-</div>
+<sub>(￣▽￣)ノ</sub>
+
+```text
++------------------------------------------------------------------+
+| C++ | Python | JavaScript | HTML / CSS                           |
+| Arduino | ESP32 | STM32 | Windows | Web Audio | Pharmacology | Music |
++------------------------------------------------------------------+
+```
 
 ---
 
-<table>
-  <tr>
-    <td width="18%" valign="middle">
-      <pre>
-      .---.
-     / .-. \
-    | | o | |
-    | |___| |
-     \_____/
-       | |
-      _| |_
-      </pre>
-    </td>
-    <td valign="middle">
-      <strong>SKILLS</strong><br />
-      C++ · Python · JavaScript · HTML / CSS<br />
-      Arduino · ESP32 · STM32 · Windows · Web Audio<br />
-      Pharmacology · Music
-    </td>
-  </tr>
-</table>
-
----
-
+```text
++------------------------------ BAD APPLE!! -----------------------+
+```
 <div align="center">
-  <strong>BAD APPLE!!</strong>
-  <br />
   <img src="assets/bad-apple-contribution.gif" alt="Bad Apple animated in a GitHub contribution grid" width="686" />
   <br />
   <sub><a href="https://github.com/ookoukibob/Contribution-Grid-GIF">made with Contribution-Grid-GIF</a></sub>
@@ -68,23 +50,14 @@
 
 ---
 
-## 01 / RESEARCH
+```text
++------------------------------ 01 / RESEARCH ---------------------+
+```
 
 <table>
   <tr>
     <td width="22%" valign="top">
-      <pre>
-        .---.
-       /     \
-      |  N   |
-       \     /
-        '---'
-          |
-      .---+---.
-     /    |    \
-    *     *     *
-      </pre>
-      <strong><a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a></strong>
+      <strong>🧬 <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a></strong>
       <br /><sub>IN PROGRESS</sub>
     </td>
     <td>
@@ -93,24 +66,14 @@
   </tr>
 </table>
 
----
-
-## 02 / PROJECTS
+```text
++------------------------------ 02 / PROJECTS ---------------------+
+```
 
 <table>
   <tr>
-    <td width="22%" valign="top">
-      <pre>
-       .--.
-      /    \
-     | () ()|
-      \  ^ /
-       ||||
-      /____\
-      </pre>
-    </td>
     <td valign="top">
-      <strong>Neuropharmacology Sandbox</strong><br />
+      <h3>🧪 Neuropharmacology Sandbox</h3>
       Pharmacology calculations, PK/PD models, and data provenance.
       <br /><br />
       <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Source ↗</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo ↗</a>
@@ -118,16 +81,7 @@
   </tr>
   <tr>
     <td valign="top">
-      <pre>
-        .  .  .
-      .  \ | /  .
-        -- * --
-      .  / | \  .
-        '  '  '
-      </pre>
-    </td>
-    <td valign="top">
-      <strong>Polyrhythmic Metronome</strong><br />
+      <h3>🥁 Polyrhythmic Metronome</h3>
       An offline metronome for unreasonable time signatures.
       <br /><br />
       <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Source ↗</a> · <a href="https://polyrhythmic-metronome.pages.dev/">Live demo ↗</a>
@@ -135,15 +89,7 @@
   </tr>
   <tr>
     <td valign="top">
-      <pre>
-      .-+-+-+-+-.
-      |Q|W|E|R|T|
-      '-+-+-+-+-'
-       |_______|
-      </pre>
-    </td>
-    <td valign="top">
-      <strong>TextDeck</strong><br />
+      <h3>⌨️ TextDeck</h3>
       Windows text input via SendInput, virtual HID, and ESP32-S3.
       <br /><br />
       <a href="https://github.com/ookoukibob/TextDeck">Source ↗</a>
@@ -153,7 +99,9 @@
 
 ---
 
-## 03 / GITHUB ACTIVITY
+```text
++-------------------------- 03 / GITHUB ACTIVITY ------------------+
+```
 
 <div align="center">
   <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/card/mini/ookoukibob?theme=dark&v=1796532745968" alt="GitHub Roast 评分徽章" /></a>
