@@ -92,7 +92,7 @@ def main(source_path: str) -> None:
             animated.seek(frame_index)
             duration = max(40, animated.info.get("duration", 80) * step)
             frame = ImageOps.fit(
-                animated.convert("RGBA"),
+                animated.convert("RGB"),
                 (16 * BANNER_COLUMNS, 9 * BANNER_COLUMNS),
                 method=Image.Resampling.LANCZOS,
                 centering=(0.5, 0.46),
