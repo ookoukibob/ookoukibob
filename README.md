@@ -115,7 +115,7 @@
 <table width="70%" align="center">
   <tr>
     <td align="center">
-      <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/card/mini/ookoukibob?theme=dark&v=1796532745968" alt="GitHub Roast 评分徽章" width="100%" /></a>
+      <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/card/mini/ookoukibob?theme=dark&v=1796785863939" alt="GitHub Roast 评分徽章" width="100%" /></a>
     </td>
   </tr>
   <tr>
@@ -135,4 +135,8 @@
   </tr>
 </table>
 
-<div align="center"><sub>✦ &nbsp; (っ˘ω˘ς ) &nbsp; ✦</sub></div>
+<div align="center">
+  <a href="https://x.com/ookoukibob">X · @ookoukibob</a> &nbsp;·&nbsp; <a href="mailto:ookoukibob@proton.me">ookoukibob@proton.me</a>
+  <br /><br />
+  <sub>✦ &nbsp; (っ˘ω˘ς ) &nbsp; ✦</sub>
+</div>
