@@ -7,23 +7,7 @@
 ---
 
 <div align="center">
-
-```text
-.----------------------------------------------------------------.
-|  LANGUAGES                                                     |
-|                                                                |
-|    [ C++ ]  [ Python ]  [ JavaScript ]  [ HTML / CSS ]         |
-|                                                                |
-|  HARDWARE                                                      |
-|                                                                |
-|    [ Arduino ]  [ ESP32 ]  [ STM32 ]  [ Windows ]              |
-|                                                                |
-|  OTHER                                                         |
-|                                                                |
-|    [ Web Audio ]  [ Pharmacology ]  [ Music ]                  |
-'----------------------------------------------------------------'
-```
-
+  <img src="assets/tech-pixel-badges.svg" alt="Pixel art technology badges: C++, Python, JavaScript, HTML and CSS, Arduino, ESP32, STM32, Windows, Web Audio, Pharmacology, and Music" width="100%" />
 </div>
 
 ---
