@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="278" viewBox="0 0 720 278">
+<rect width="720" height="278" rx="3" fill="#101018"/>
+<g font-family="monospace" xml:space="preserve">
+ <text x="18" y="27" fill="#f2a7c5" font-size="14">$ projects --help</text>
+ <text x="18" y="58" fill="#f2a7c5" font-size="12" font-weight="bold">AVAILABLE PROJECTS</text>
+ <text x="18" y="88" fill="#f2a7c5" font-size="13">sandbox</text>
+ <text x="146" y="88" fill="#e2e2ea" font-size="13">Neuropharmacology Sandbox</text>
+ <text x="146" y="108" fill="#a9a9b8" font-size="11">Pharmacology calculations, PK/PD models, and data provenance.</text>
+ <text x="146" y="128" fill="#f2a7c5" font-size="11">SOURCE · LIVE DEMO</text>
+ <text x="18" y="159" fill="#f2a7c5" font-size="13">metronome</text>
+ <text x="146" y="159" fill="#e2e2ea" font-size="13">Polyrhythmic Metronome</text>
+ <text x="146" y="179" fill="#a9a9b8" font-size="11">An offline metronome for unreasonable time signatures.</text>
+ <text x="146" y="199" fill="#f2a7c5" font-size="11">SOURCE · LIVE DEMO</text>
+ <text x="18" y="230" fill="#f2a7c5" font-size="13">textdeck</text>
+ <text x="146" y="230" fill="#e2e2ea" font-size="13">TextDeck</text>
+ <text x="146" y="250" fill="#a9a9b8" font-size="11">Windows text input via SendInput, virtual HID, and ESP32-S3.</text>
+ <text x="146" y="269" fill="#f2a7c5" font-size="11">SOURCE</text>
+</g></svg>
