@@ -90,7 +90,7 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="assets/top-languages.svg?v=12d05c2" alt="Language distribution by lines of code" width="100%" />
+      <img src="assets/top-languages.svg?v=55e4122" alt="Language distribution by lines of code" width="100%" />
     </td>
   </tr>
   <tr>
