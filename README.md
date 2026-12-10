@@ -9,12 +9,12 @@
 <div align="center">
   <table>
     <tr>
-      <td align="center"><img src="https://badge.deathunter.com/badge?tech=cpp&amp;score=0&amp;scale=2&amp;material=silver" alt="C++ pixel badge" height="64" /><br /><sub><code>C++</code></sub></td>
-      <td align="center"><img src="https://badge.deathunter.com/badge?tech=python&amp;score=0&amp;scale=2&amp;material=silver" alt="Python pixel badge" height="64" /><br /><sub><code>Python</code></sub></td>
-      <td align="center"><img src="https://badge.deathunter.com/badge?tech=javascript&amp;score=0&amp;scale=2&amp;material=silver" alt="JavaScript pixel badge" height="64" /><br /><sub><code>JavaScript</code></sub></td>
-      <td align="center"><img src="https://badge.deathunter.com/badge?tech=html&amp;score=0&amp;scale=2&amp;material=silver" alt="HTML pixel badge" height="64" /><br /><sub><code>HTML</code></sub></td>
-      <td align="center"><img src="https://badge.deathunter.com/badge?tech=css&amp;score=0&amp;scale=2&amp;material=silver" alt="CSS pixel badge" height="64" /><br /><sub><code>CSS</code></sub></td>
-      <td align="center"><img src="https://badge.deathunter.com/badge?tech=win11&amp;score=0&amp;scale=2&amp;material=silver" alt="Windows 11 pixel badge" height="64" /><br /><sub><code>Windows 11</code></sub></td>
+      <td align="center"><img src="https://badge.deathunter.com/badge?tech=cpp&amp;score=0&amp;scale=2&amp;material=gold" alt="C++ pixel badge" height="64" /><br /><sub><code>C++</code></sub></td>
+      <td align="center"><img src="https://badge.deathunter.com/badge?tech=python&amp;score=0&amp;scale=2&amp;material=gold" alt="Python pixel badge" height="64" /><br /><sub><code>Python</code></sub></td>
+      <td align="center"><img src="https://badge.deathunter.com/badge?tech=javascript&amp;score=0&amp;scale=2&amp;material=gold" alt="JavaScript pixel badge" height="64" /><br /><sub><code>JavaScript</code></sub></td>
+      <td align="center"><img src="https://badge.deathunter.com/badge?tech=html&amp;score=0&amp;scale=2&amp;material=gold" alt="HTML pixel badge" height="64" /><br /><sub><code>HTML</code></sub></td>
+      <td align="center"><img src="https://badge.deathunter.com/badge?tech=css&amp;score=0&amp;scale=2&amp;material=gold" alt="CSS pixel badge" height="64" /><br /><sub><code>CSS</code></sub></td>
+      <td align="center"><img src="https://badge.deathunter.com/badge?tech=win11&amp;score=0&amp;scale=2&amp;material=gold" alt="Windows 11 pixel badge" height="64" /><br /><sub><code>Windows 11</code></sub></td>
     </tr>
   </table>
 </div>
