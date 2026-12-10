@@ -8,19 +8,19 @@
 
 <div align="center">
 
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=plastic&color=4B8CA5&labelColor=9ED8E8&logo=cplusplus&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=plastic&color=5D91B8&labelColor=9ED8E8&logo=python&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=plastic&color=8B7EAF&labelColor=9ED8E8&logo=javascript&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=plastic&color=6F9D9A&labelColor=9ED8E8&logo=html5&logoColor=FFFFFF" />
   <br />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=plastic&color=4C8E9A&labelColor=9ED8E8&logo=arduino&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=plastic&color=A66F86&labelColor=9ED8E8&logo=espressif&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/STM32-03234B?style=plastic&color=527A9E&labelColor=9ED8E8&logo=stmicroelectronics&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=plastic&color=6C8EAA&labelColor=9ED8E8&logo=windows&logoColor=FFFFFF" />
   <br />
-  <img src="https://img.shields.io/badge/Web_Audio-6A5ACD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Pharmacology-6B8E23?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Music-BA55D3?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Web_Audio-6A5ACD?style=plastic&color=668DA8&labelColor=9ED8E8" />
+  <img src="https://img.shields.io/badge/Pharmacology-6B8E23?style=plastic&color=8A83AA&labelColor=9ED8E8" />
+  <img src="https://img.shields.io/badge/Music-BA55D3?style=plastic&color=6D9A91&labelColor=9ED8E8" />
 
 </div>
 
