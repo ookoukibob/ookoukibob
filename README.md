@@ -42,14 +42,27 @@
 </div>
 
 <pre>
-+--[ RESEARCH ]-----------------------------------------------------------------------+
-| [01] <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a>                         [ IN PROGRESS ] |
-|      A CNS pharmacology platform for exploring molecular activity, target          |
-|      relationships, and mechanistic hypotheses.                                    |
-|      147-target CNS registry / 92,363 activity measurements                        |
-|      51,116 compounds / 137 targets / 40 predictive targets                        |
-|      [ <a href="https://github.com/ookoukibob/NeuropharmacologyNext">SOURCE</a> ]                                                              |
-+------------------------------------------------------------------------------------+
+$ research --help
+
+NAME
+    <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a>  —  CNS pharmacology research platform
+
+DESCRIPTION
+    Explore molecular activity, target relationships, and mechanistic hypotheses.
+
+DATA
+    CNS targets                 147
+    Activity measurements    92,363
+    Compounds                 51,116
+    Targets with data            137
+    Predictive targets            40
+
+NOTE
+    Predictions, experimental evidence, and mechanistic hypotheses are kept
+    distinct. External validation remains an open research task.
+
+LINKS
+    source    <a href="https://github.com/ookoukibob/NeuropharmacologyNext">github.com/ookoukibob/NeuropharmacologyNext</a>
 </pre>
 
 ---
@@ -59,19 +72,28 @@
 </div>
 
 <pre>
-+--[ PROJECTS ]----------------------------------------------------------------------+
-| [01] <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Neuropharmacology Sandbox</a>                                                |
-|      Pharmacology calculations, PK/PD models, and data provenance.                 |
-|      [ <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">SOURCE</a> ]  [ <a href="https://neuropharmacology-sandbox.pages.dev/">LIVE DEMO</a> ]                                                   |
-|                                                                                    |
-| [02] <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Polyrhythmic Metronome</a>                                                     |
-|      An offline metronome for unreasonable time signatures.                        |
-|      [ <a href="https://github.com/ookoukibob/polyrhythmic-metronome">SOURCE</a> ]  [ <a href="https://polyrhythmic-metronome.pages.dev/">LIVE DEMO</a> ]                                                   |
-|                                                                                    |
-| [03] <a href="https://github.com/ookoukibob/TextDeck">TextDeck</a>                                                                           |
-|      Windows text input via SendInput, virtual HID, and ESP32-S3.                   |
-|      [ <a href="https://github.com/ookoukibob/TextDeck">SOURCE</a> ]                                                                    |
-+------------------------------------------------------------------------------------+
+$ projects --help
+
+AVAILABLE PROJECTS
+
+  sandbox
+    <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Neuropharmacology Sandbox</a>
+    Pharmacology calculations, PK/PD models, and data provenance.
+    source     <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">GitHub</a>
+    demo       <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo</a>
+
+  metronome
+    <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Polyrhythmic Metronome</a>
+    An offline metronome for unreasonable time signatures.
+    source     <a href="https://github.com/ookoukibob/polyrhythmic-metronome">GitHub</a>
+    demo       <a href="https://polyrhythmic-metronome.pages.dev/">Live demo</a>
+
+  textdeck
+    <a href="https://github.com/ookoukibob/TextDeck">TextDeck</a>
+    Windows text input via SendInput, virtual HID, and ESP32-S3.
+    source     <a href="https://github.com/ookoukibob/TextDeck">GitHub</a>
+
+Use "source" to inspect the code; "demo" to try it online.
 </pre>
 
 ---
