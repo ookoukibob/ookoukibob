@@ -58,15 +58,15 @@
 
 <table align="center">
   <tr>
-    <td><code>├── sandbox</code></td>
+    <td><code>├── Neuropharmacology Sandbox</code></td>
     <td><sub><code><a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">[ SOURCE ]</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">[ DEMO ]</a></code></sub></td>
   </tr>
   <tr>
-    <td><code>├── metronome</code></td>
+    <td><code>├── Polyrhythmic Metronome</code></td>
     <td><sub><code><a href="https://github.com/ookoukibob/polyrhythmic-metronome">[ SOURCE ]</a> · <a href="https://polyrhythmic-metronome.pages.dev/">[ DEMO ]</a></code></sub></td>
   </tr>
   <tr>
-    <td><code>└── textdeck</code></td>
+    <td><code>└── TextDeck</code></td>
     <td><sub><code><a href="https://github.com/ookoukibob/TextDeck">[ SOURCE ]</a></code></sub></td>
   </tr>
 </table>
