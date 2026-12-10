@@ -6,13 +6,17 @@
  <text x="18" y="88" fill="#f2a7c5" font-size="13">sandbox</text>
  <text x="146" y="88" fill="#e2e2ea" font-size="13">Neuropharmacology Sandbox</text>
  <text x="146" y="108" fill="#a9a9b8" font-size="11">Pharmacology calculations, PK/PD models, and data provenance.</text>
- <text x="146" y="128" fill="#f2a7c5" font-size="11">SOURCE · LIVE DEMO</text>
+ <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox"><text x="146" y="128" fill="#f2a7c5" font-size="11">SOURCE</text></a>
+ <text x="205" y="128" fill="#f2a7c5" font-size="11">·</text>
+ <a href="https://neuropharmacology-sandbox.pages.dev/"><text x="218" y="128" fill="#f2a7c5" font-size="11">LIVE DEMO</text></a>
  <text x="18" y="159" fill="#f2a7c5" font-size="13">metronome</text>
  <text x="146" y="159" fill="#e2e2ea" font-size="13">Polyrhythmic Metronome</text>
  <text x="146" y="179" fill="#a9a9b8" font-size="11">An offline metronome for unreasonable time signatures.</text>
- <text x="146" y="199" fill="#f2a7c5" font-size="11">SOURCE · LIVE DEMO</text>
+ <a href="https://github.com/ookoukibob/polyrhythmic-metronome"><text x="146" y="199" fill="#f2a7c5" font-size="11">SOURCE</text></a>
+ <text x="205" y="199" fill="#f2a7c5" font-size="11">·</text>
+ <a href="https://polyrhythmic-metronome.pages.dev/"><text x="218" y="199" fill="#f2a7c5" font-size="11">LIVE DEMO</text></a>
  <text x="18" y="230" fill="#f2a7c5" font-size="13">textdeck</text>
  <text x="146" y="230" fill="#e2e2ea" font-size="13">TextDeck</text>
  <text x="146" y="250" fill="#a9a9b8" font-size="11">Windows text input via SendInput, virtual HID, and ESP32-S3.</text>
- <text x="146" y="269" fill="#f2a7c5" font-size="11">SOURCE</text>
+ <a href="https://github.com/ookoukibob/TextDeck"><text x="146" y="269" fill="#f2a7c5" font-size="11">SOURCE</text></a>
 </g></svg>
