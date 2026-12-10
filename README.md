@@ -41,29 +41,13 @@
   <img src="assets/research-title.svg" alt="01 / RESEARCH" width="100%" />
 </div>
 
-<pre>
-<font color="#f2a7c5">$ research --help</font>
+<div align="center">
+  <img src="assets/research-help.svg" alt="Research command help" width="100%" />
+</div>
 
-<font color="#f2a7c5">NAME</font>
-    <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a>  —  CNS pharmacology research platform
-
-<font color="#f2a7c5">DESCRIPTION</font>
-    Explore molecular activity, target relationships, and mechanistic hypotheses.
-
-<font color="#f2a7c5">DATA</font>
-    CNS targets                 <font color="#f2a7c5">147</font>
-    Activity measurements    <font color="#f2a7c5">92,363</font>
-    Compounds                 <font color="#f2a7c5">51,116</font>
-    Targets with data            <font color="#f2a7c5">137</font>
-    Predictive targets            <font color="#f2a7c5">40</font>
-
-<font color="#f2a7c5">NOTE</font>
-    Predictions, experimental evidence, and mechanistic hypotheses are kept
-    distinct. External validation remains an open research task.
-
-<font color="#f2a7c5">LINKS</font>
-    <font color="#f2a7c5">source</font>    <a href="https://github.com/ookoukibob/NeuropharmacologyNext">github.com/ookoukibob/NeuropharmacologyNext</a>
-</pre>
+<div align="center">
+  <a href="https://github.com/ookoukibob/NeuropharmacologyNext">[ SOURCE ]</a>
+</div>
 
 ---
 
@@ -71,30 +55,21 @@
   <img src="assets/projects-title.svg" alt="02 / PROJECTS" width="100%" />
 </div>
 
-<pre>
-<font color="#f2a7c5">$ projects --help</font>
+<div align="center">
+  <img src="assets/projects-help.svg" alt="Projects command help" width="100%" />
+</div>
 
-<font color="#f2a7c5">AVAILABLE PROJECTS</font>
-
-  <font color="#f2a7c5">sandbox</font>
-    <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Neuropharmacology Sandbox</a>
-    Pharmacology calculations, PK/PD models, and data provenance.
-    <font color="#f2a7c5">source</font>     <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">GitHub</a>
-    <font color="#f2a7c5">demo</font>       <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo</a>
-
-  <font color="#f2a7c5">metronome</font>
-    <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Polyrhythmic Metronome</a>
-    An offline metronome for unreasonable time signatures.
-    <font color="#f2a7c5">source</font>     <a href="https://github.com/ookoukibob/polyrhythmic-metronome">GitHub</a>
-    <font color="#f2a7c5">demo</font>       <a href="https://polyrhythmic-metronome.pages.dev/">Live demo</a>
-
-  <font color="#f2a7c5">textdeck</font>
-    <a href="https://github.com/ookoukibob/TextDeck">TextDeck</a>
-    Windows text input via SendInput, virtual HID, and ESP32-S3.
-    <font color="#f2a7c5">source</font>     <a href="https://github.com/ookoukibob/TextDeck">GitHub</a>
-
-<font color="#f2a7c5">Use "source" to inspect the code; "demo" to try it online.</font>
-</pre>
+<div align="center">
+  <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">[ SANDBOX SOURCE ]</a>
+  &nbsp;·&nbsp;
+  <a href="https://neuropharmacology-sandbox.pages.dev/">[ SANDBOX DEMO ]</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ookoukibob/polyrhythmic-metronome">[ METRONOME SOURCE ]</a>
+  &nbsp;·&nbsp;
+  <a href="https://polyrhythmic-metronome.pages.dev/">[ METRONOME DEMO ]</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ookoukibob/TextDeck">[ TEXTDECK SOURCE ]</a>
+</div>
 
 ---
 
