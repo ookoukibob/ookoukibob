@@ -41,27 +41,24 @@
   <img src="assets/research-title.svg" alt="01 / RESEARCH" width="100%" />
 </div>
 
-<table width="100%" style="width: 100%; min-width: 100%; table-layout: fixed;">
-  <tr>
-    <td colspan="2"><img src="assets/table-width.svg" width="900" height="1" alt="" /></td>
-  </tr>
-  <colgroup>
-    <col width="30%" />
-    <col width="70%" />
-  </colgroup>
-  <tr>
-    <td width="30%" valign="top">
-      <strong>🧬 <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a></strong>
-      <br /><sub>IN PROGRESS</sub>
-    </td>
-    <td width="70%" valign="top">
-      <p>A CNS pharmacology platform for exploring molecular activity, target relationships, and mechanistic hypotheses.</p>
-      <p>147-target CNS registry · 92,363 activity measurements · 51,116 compounds · 137 targets · 40 predictive targets</p>
-      <p>Predictions remain distinct from experimental evidence and mechanistic hypotheses. External validation remains an open research task.</p>
-      <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Source ↗</a>
-    </td>
-  </tr>
-</table>
+<pre>
++--[ RESEARCH ]--------------------------------------------------------------------------+
+|                                                                                        |
+|  [01] <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a>                               [ IN PROGRESS ]  |
+|  |                                                                                     |
+|  +-- A CNS pharmacology platform for exploring molecular activity, target             |
+|  |   relationships, and mechanistic hypotheses.                                        |
+|  |                                                                                     |
+|  +-- 147-target CNS registry / 92,363 activity measurements                            |
+|  |   51,116 compounds / 137 targets / 40 predictive targets                            |
+|  |                                                                                     |
+|  +-- Predictions remain distinct from experimental evidence and mechanistic           |
+|  |   hypotheses. External validation remains an open research task.                    |
+|  |                                                                                     |
+|  +-- [ <a href="https://github.com/ookoukibob/NeuropharmacologyNext">SOURCE</a> ]                                                               |
+|                                                                                        |
++----------------------------------------------------------------------------------------+
+</pre>
 
 ---
 
@@ -69,42 +66,23 @@
   <img src="assets/projects-title.svg" alt="02 / PROJECTS" width="100%" />
 </div>
 
-<table width="100%" style="width: 100%; min-width: 100%; table-layout: fixed;">
-  <tr>
-    <td colspan="2"><img src="assets/table-width.svg" width="900" height="1" alt="" /></td>
-  </tr>
-  <colgroup>
-    <col width="30%" />
-    <col width="70%" />
-  </colgroup>
-  <tr>
-    <td width="30%" valign="top">
-      <strong>🧪 <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Neuropharmacology Sandbox</a></strong>
-    </td>
-    <td width="70%" valign="top">
-      <p>Pharmacology calculations, PK/PD models, and data provenance.</p>
-      <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Source ↗</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="30%" valign="top">
-      <strong>🥁 <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Polyrhythmic Metronome</a></strong>
-    </td>
-    <td width="70%" valign="top">
-      <p>An offline metronome for unreasonable time signatures.</p>
-      <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Source ↗</a> · <a href="https://polyrhythmic-metronome.pages.dev/">Live demo ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="30%" valign="top">
-      <strong>⌨️ <a href="https://github.com/ookoukibob/TextDeck">TextDeck</a></strong>
-    </td>
-    <td width="70%" valign="top">
-      <p>Windows text input via SendInput, virtual HID, and ESP32-S3.</p>
-      <a href="https://github.com/ookoukibob/TextDeck">Source ↗</a>
-    </td>
-  </tr>
-</table>
+<pre>
++--[ PROJECTS ]--------------------------------------------------------------------------+
+|                                                                                        |
+|  [01] <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Neuropharmacology Sandbox</a>                                       |
+|  |   Pharmacology calculations, PK/PD models, and data provenance.                     |
+|  +-- [ <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">SOURCE</a> ]  [ <a href="https://neuropharmacology-sandbox.pages.dev/">LIVE DEMO</a> ]                                                   |
+|                                                                                        |
+|  [02] <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Polyrhythmic Metronome</a>                                            |
+|  |   An offline metronome for unreasonable time signatures.                            |
+|  +-- [ <a href="https://github.com/ookoukibob/polyrhythmic-metronome">SOURCE</a> ]  [ <a href="https://polyrhythmic-metronome.pages.dev/">LIVE DEMO</a> ]                                                   |
+|                                                                                        |
+|  [03] <a href="https://github.com/ookoukibob/TextDeck">TextDeck</a>                                                                      |
+|  |   Windows text input via SendInput, virtual HID, and ESP32-S3.                       |
+|  +-- [ <a href="https://github.com/ookoukibob/TextDeck">SOURCE</a> ]                                                                       |
+|                                                                                        |
++----------------------------------------------------------------------------------------+
+</pre>
 
 ---
 
