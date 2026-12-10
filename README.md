@@ -41,20 +41,24 @@
   <img src="assets/research-title.svg" alt="01 / RESEARCH" width="100%" />
 </div>
 
-<table width="100%" border="1" bordercolor="#f2a7c5" cellpadding="12" cellspacing="0">
+<table width="100%" style="width: 100%; min-width: 100%; table-layout: fixed;">
   <tr>
-    <td bgcolor="#101018">
-      <font color="#f2a7c5"><code>● ● ● &nbsp; RESEARCH / 01</code></font>
-      <br />
-      <font color="#f2a7c5"><strong>🧬 Neuropharmacology Next</strong></font>
-      <font color="#a9a9b8"><sub> &nbsp; [ IN PROGRESS ]</sub></font>
-      <hr />
-      <font color="#e2e2ea">
-        <p>A CNS pharmacology platform for exploring molecular activity, target relationships, and mechanistic hypotheses.</p>
-        <p>147-target CNS registry · 92,363 activity measurements · 51,116 compounds · 137 targets · 40 predictive targets</p>
-        <p>Predictions remain distinct from experimental evidence and mechanistic hypotheses. External validation remains an open research task.</p>
-      </font>
-      <font color="#f2a7c5"><code>[ <a href="https://github.com/ookoukibob/NeuropharmacologyNext">SOURCE ↗</a> ]</code></font>
+    <td colspan="2"><img src="assets/table-width.svg" width="900" height="1" alt="" /></td>
+  </tr>
+  <colgroup>
+    <col width="30%" />
+    <col width="70%" />
+  </colgroup>
+  <tr>
+    <td width="30%" valign="top">
+      <strong>🧬 <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a></strong>
+      <br /><sub>IN PROGRESS</sub>
+    </td>
+    <td width="70%" valign="top">
+      <p>A CNS pharmacology platform for exploring molecular activity, target relationships, and mechanistic hypotheses.</p>
+      <p>147-target CNS registry · 92,363 activity measurements · 51,116 compounds · 137 targets · 40 predictive targets</p>
+      <p>Predictions remain distinct from experimental evidence and mechanistic hypotheses. External validation remains an open research task.</p>
+      <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Source ↗</a>
     </td>
   </tr>
 </table>
@@ -65,45 +69,39 @@
   <img src="assets/projects-title.svg" alt="02 / PROJECTS" width="100%" />
 </div>
 
-<table width="100%" border="1" bordercolor="#f2a7c5" cellpadding="12" cellspacing="0">
+<table width="100%" style="width: 100%; min-width: 100%; table-layout: fixed;">
   <tr>
-    <td bgcolor="#101018">
-      <font color="#f2a7c5"><code>● ● ● &nbsp; PROJECTS / 01</code></font>
-      <br />
-      <font color="#f2a7c5"><strong>🧪 Neuropharmacology Sandbox</strong></font>
-      <hr />
-      <font color="#e2e2ea"><p>Pharmacology calculations, PK/PD models, and data provenance.</p></font>
-      <font color="#f2a7c5"><code>[ <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">SOURCE ↗</a> ] &nbsp; [ <a href="https://neuropharmacology-sandbox.pages.dev/">LIVE DEMO ↗</a> ]</code></font>
+    <td colspan="2"><img src="assets/table-width.svg" width="900" height="1" alt="" /></td>
+  </tr>
+  <colgroup>
+    <col width="30%" />
+    <col width="70%" />
+  </colgroup>
+  <tr>
+    <td width="30%" valign="top">
+      <strong>🧪 <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Neuropharmacology Sandbox</a></strong>
+    </td>
+    <td width="70%" valign="top">
+      <p>Pharmacology calculations, PK/PD models, and data provenance.</p>
+      <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Source ↗</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">Live demo ↗</a>
     </td>
   </tr>
-</table>
-
-<br />
-
-<table width="100%" border="1" bordercolor="#f2a7c5" cellpadding="12" cellspacing="0">
   <tr>
-    <td bgcolor="#101018">
-      <font color="#f2a7c5"><code>● ● ● &nbsp; PROJECTS / 02</code></font>
-      <br />
-      <font color="#f2a7c5"><strong>🥁 Polyrhythmic Metronome</strong></font>
-      <hr />
-      <font color="#e2e2ea"><p>An offline metronome for unreasonable time signatures.</p></font>
-      <font color="#f2a7c5"><code>[ <a href="https://github.com/ookoukibob/polyrhythmic-metronome">SOURCE ↗</a> ] &nbsp; [ <a href="https://polyrhythmic-metronome.pages.dev/">LIVE DEMO ↗</a> ]</code></font>
+    <td width="30%" valign="top">
+      <strong>🥁 <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Polyrhythmic Metronome</a></strong>
+    </td>
+    <td width="70%" valign="top">
+      <p>An offline metronome for unreasonable time signatures.</p>
+      <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Source ↗</a> · <a href="https://polyrhythmic-metronome.pages.dev/">Live demo ↗</a>
     </td>
   </tr>
-</table>
-
-<br />
-
-<table width="100%" border="1" bordercolor="#f2a7c5" cellpadding="12" cellspacing="0">
   <tr>
-    <td bgcolor="#101018">
-      <font color="#f2a7c5"><code>● ● ● &nbsp; PROJECTS / 03</code></font>
-      <br />
-      <font color="#f2a7c5"><strong>⌨️ TextDeck</strong></font>
-      <hr />
-      <font color="#e2e2ea"><p>Windows text input via SendInput, virtual HID, and ESP32-S3.</p></font>
-      <font color="#f2a7c5"><code>[ <a href="https://github.com/ookoukibob/TextDeck">SOURCE ↗</a> ]</code></font>
+    <td width="30%" valign="top">
+      <strong>⌨️ <a href="https://github.com/ookoukibob/TextDeck">TextDeck</a></strong>
+    </td>
+    <td width="70%" valign="top">
+      <p>Windows text input via SendInput, virtual HID, and ESP32-S3.</p>
+      <a href="https://github.com/ookoukibob/TextDeck">Source ↗</a>
     </td>
   </tr>
 </table>
