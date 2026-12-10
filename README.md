@@ -45,9 +45,6 @@
   <img src="assets/research-help.svg" alt="Research command help" width="100%" />
 </div>
 
-<div align="center">
-  <a href="https://github.com/ookoukibob/NeuropharmacologyNext">[ SOURCE ]</a>
-</div>
 
 ---
 
