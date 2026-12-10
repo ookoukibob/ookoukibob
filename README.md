@@ -42,22 +42,14 @@
 </div>
 
 <pre>
-+--[ RESEARCH ]--------------------------------------------------------------------------+
-|                                                                                        |
-|  [01] <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a>                               [ IN PROGRESS ]  |
-|  |                                                                                     |
-|  +-- A CNS pharmacology platform for exploring molecular activity, target             |
-|  |   relationships, and mechanistic hypotheses.                                        |
-|  |                                                                                     |
-|  +-- 147-target CNS registry / 92,363 activity measurements                            |
-|  |   51,116 compounds / 137 targets / 40 predictive targets                            |
-|  |                                                                                     |
-|  +-- Predictions remain distinct from experimental evidence and mechanistic           |
-|  |   hypotheses. External validation remains an open research task.                    |
-|  |                                                                                     |
-|  +-- [ <a href="https://github.com/ookoukibob/NeuropharmacologyNext">SOURCE</a> ]                                                               |
-|                                                                                        |
-+----------------------------------------------------------------------------------------+
++--[ RESEARCH ]-----------------------------------------------------------------------+
+| [01] <a href="https://github.com/ookoukibob/NeuropharmacologyNext">Neuropharmacology Next</a>                         [ IN PROGRESS ] |
+|      A CNS pharmacology platform for exploring molecular activity, target          |
+|      relationships, and mechanistic hypotheses.                                    |
+|      147-target CNS registry / 92,363 activity measurements                        |
+|      51,116 compounds / 137 targets / 40 predictive targets                        |
+|      [ <a href="https://github.com/ookoukibob/NeuropharmacologyNext">SOURCE</a> ]                                                              |
++------------------------------------------------------------------------------------+
 </pre>
 
 ---
@@ -67,21 +59,19 @@
 </div>
 
 <pre>
-+--[ PROJECTS ]--------------------------------------------------------------------------+
-|                                                                                        |
-|  [01] <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Neuropharmacology Sandbox</a>                                       |
-|  |   Pharmacology calculations, PK/PD models, and data provenance.                     |
-|  +-- [ <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">SOURCE</a> ]  [ <a href="https://neuropharmacology-sandbox.pages.dev/">LIVE DEMO</a> ]                                                   |
-|                                                                                        |
-|  [02] <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Polyrhythmic Metronome</a>                                            |
-|  |   An offline metronome for unreasonable time signatures.                            |
-|  +-- [ <a href="https://github.com/ookoukibob/polyrhythmic-metronome">SOURCE</a> ]  [ <a href="https://polyrhythmic-metronome.pages.dev/">LIVE DEMO</a> ]                                                   |
-|                                                                                        |
-|  [03] <a href="https://github.com/ookoukibob/TextDeck">TextDeck</a>                                                                      |
-|  |   Windows text input via SendInput, virtual HID, and ESP32-S3.                       |
-|  +-- [ <a href="https://github.com/ookoukibob/TextDeck">SOURCE</a> ]                                                                       |
-|                                                                                        |
-+----------------------------------------------------------------------------------------+
++--[ PROJECTS ]----------------------------------------------------------------------+
+| [01] <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">Neuropharmacology Sandbox</a>                                                |
+|      Pharmacology calculations, PK/PD models, and data provenance.                 |
+|      [ <a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">SOURCE</a> ]  [ <a href="https://neuropharmacology-sandbox.pages.dev/">LIVE DEMO</a> ]                                                   |
+|                                                                                    |
+| [02] <a href="https://github.com/ookoukibob/polyrhythmic-metronome">Polyrhythmic Metronome</a>                                                     |
+|      An offline metronome for unreasonable time signatures.                        |
+|      [ <a href="https://github.com/ookoukibob/polyrhythmic-metronome">SOURCE</a> ]  [ <a href="https://polyrhythmic-metronome.pages.dev/">LIVE DEMO</a> ]                                                   |
+|                                                                                    |
+| [03] <a href="https://github.com/ookoukibob/TextDeck">TextDeck</a>                                                                           |
+|      Windows text input via SendInput, virtual HID, and ESP32-S3.                   |
+|      [ <a href="https://github.com/ookoukibob/TextDeck">SOURCE</a> ]                                                                    |
++------------------------------------------------------------------------------------+
 </pre>
 
 ---
