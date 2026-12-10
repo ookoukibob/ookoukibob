@@ -120,17 +120,17 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="assets/github-stats.svg" alt="GitHub statistics" width="100%" />
+      <img src="assets/github-stats.svg?v=12d05c2" alt="GitHub statistics" width="100%" />
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="assets/top-languages.svg" alt="Language distribution by lines of code" width="100%" />
+      <img src="assets/top-languages.svg?v=12d05c2" alt="Language distribution by lines of code" width="100%" />
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="assets/repo-lines.svg" alt="Non-empty source lines by repository" width="100%" />
+      <img src="assets/repo-lines.svg?v=12d05c2" alt="Non-empty source lines by repository" width="100%" />
     </td>
   </tr>
 </table>
