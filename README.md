@@ -9,9 +9,9 @@
 <div align="center">
   <table align="center" width="100%" cellpadding="7">
     <tr>
+      <td align="center"><img src="https://badge.deathunter.com/badge?tech=clang&amp;score=6&amp;scale=1&amp;material=fullmetal-gold" alt="C (Clang) pixel badge" height="56" /></td>
       <td align="center"><img src="https://badge.deathunter.com/badge?tech=cpp&amp;score=6&amp;scale=1&amp;material=fullmetal-gold" alt="C++ pixel badge" height="56" /></td>
       <td align="center"><img src="https://badge.deathunter.com/badge?tech=python&amp;score=6&amp;scale=1&amp;material=fullmetal-gold" alt="Python pixel badge" height="56" /></td>
-      <td align="center"><img src="https://badge.deathunter.com/badge?tech=csharp&amp;score=6&amp;scale=1&amp;material=fullmetal-gold" alt="C# pixel badge" height="56" /></td>
       <td align="center"><img src="https://badge.deathunter.com/badge?tech=javascript&amp;score=6&amp;scale=1&amp;material=fullmetal-gold" alt="JavaScript pixel badge" height="56" /></td>
       <td align="center"><img src="https://badge.deathunter.com/badge?tech=typescript&amp;score=6&amp;scale=1&amp;material=fullmetal-gold" alt="TypeScript pixel badge" height="56" /></td>
       <td align="center"><img src="https://badge.deathunter.com/badge?tech=bash&amp;score=6&amp;scale=1&amp;material=fullmetal-gold" alt="Bash pixel badge" height="56" /></td>
