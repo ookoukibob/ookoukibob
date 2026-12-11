@@ -6,12 +6,12 @@
 <text x="12" y="231" fill="#f2a7c5" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">+---------------------------------------------------------------------------------------+</text>
 </g>
 <text x="12" y="43" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| TypeScript  [############################################################]  90,053 |</text>
-<text x="12" y="72" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| JavaScript  [#######.....................................................]  10,533 |</text>
-<text x="12" y="101" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| C++         [#######.....................................................]  10,163 |</text>
-<text x="12" y="130" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| PowerShell  [######......................................................]   8,917 |</text>
-<text x="12" y="159" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| Python      [####........................................................]   5,818 |</text>
-<text x="12" y="188" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| C           [##..........................................................]   2,864 |</text>
-<text x="12" y="217" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| CSS         [##..........................................................]   2,746 |</text>
+<text x="12" y="66" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| JavaScript  [#######.....................................................]  10,533 |</text>
+<text x="12" y="89" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| C++         [#######.....................................................]  10,163 |</text>
+<text x="12" y="112" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| PowerShell  [######......................................................]   8,917 |</text>
+<text x="12" y="135" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| Python      [####........................................................]   5,819 |</text>
+<text x="12" y="158" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| C           [##..........................................................]   2,864 |</text>
+<text x="12" y="181" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| CSS         [##..........................................................]   2,746 |</text>
 <text x="12" y="212" fill="#787fa6" font-size="11" text-anchor="start" font-family="monospace" xml:space="preserve">[ SOURCE: REPOSITORY LINE COUNTS ]</text>
 </g>
 </svg>
