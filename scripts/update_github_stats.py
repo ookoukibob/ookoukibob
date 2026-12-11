@@ -161,7 +161,7 @@ def svg_text(x, y, value, size=13, color="#e2e2ea", anchor="start"):
             f'{escape(str(value))}</text>')
 
 
-def ascii_card(title, rows, footer, height):
+def ascii_card(title, rows, footer, height, row_gap=29):
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="720" height="{height}" viewBox="0 0 720 {height}">',
         '<rect width="720" height="{}" fill="#101018"/>'.format(height),
@@ -172,7 +172,7 @@ def ascii_card(title, rows, footer, height):
         '</g>',
     ]
     for index, row in enumerate(rows):
-        parts.append(svg_text(12, 43 + index * 29, "| " + row, 13))
+        parts.append(svg_text(12, 43 + index * row_gap, "| " + row, 13))
     parts.append(svg_text(12, height - 25, footer, 11, MUTED))
     parts.extend(['</g>', '</svg>'])
     return "\n".join(parts) + "\n"
@@ -248,6 +248,7 @@ def generate(data):
         language_rows,
         "[ SOURCE: REPOSITORY LINE COUNTS ]",
         max(227, 76 + len(language_rows) * 23),
+        row_gap=23,
     )
 
     assets = ROOT / "assets"
