@@ -29,6 +29,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_github_stats.py
+      - name: Validate ASCII card output
+        run: |
+          for card in assets/github-stats.svg assets/top-languages.svg assets/repo-lines.svg; do
+            grep -Fq '+--[' "$card" || { echo "Missing ASCII frame in $card"; exit 1; }
+            if grep -Eq 'rx=|stroke-dasharray' "$card"; then
+              echo "Non-ASCII card styling detected in $card"
+              exit 1
+            fi
+          done
       - name: Commit updated cards
         run: |
           if [[ -n "$(git status --porcelain assets/github-stats.svg assets/top-languages.svg assets/activity.svg assets/repo-lines.svg)" ]]; then
