@@ -155,18 +155,32 @@ def sparkle(x, y, scale=1):
             '</g>')
 
 
-def frame(width, height, title):
+def svg_text(x, y, value, size=13, color="#e2e2ea", anchor="start"):
+    return (f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" '
+            f'text-anchor="{anchor}" font-family="monospace" xml:space="preserve">'
+            f'{escape(str(value))}</text>')
+
+
+def ascii_card(title, rows, footer, height):
     parts = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
-        f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="14" fill="{BG}" stroke="{PURPLE}" stroke-width="1.3"/>',
-        f'<rect x="7" y="7" width="{width-14}" height="{height-14}" rx="10" fill="none" stroke="{PINK}" stroke-opacity=".4" stroke-dasharray="1 5"/>',
-        label(25, 34, title, 16, PURPLE, 650),
-        sparkle(width-34, 26, .9),
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="720" height="{height}" viewBox="0 0 720 {height}">',
+        '<rect width="720" height="{}" fill="#101018"/>'.format(height),
+        '<g font-family="monospace" xml:space="preserve">',
+        f'<g fill="{PINK}" font-size="13">',
+        svg_text(12, 18, f"+--[ {title} ]" + "-" * max(1, 87 - len(title)) + "+", 13, PINK),
+        svg_text(12, height - 6, "+" + "-" * 87 + "+", 13, PINK),
+        '</g>',
     ]
-    for x in range(20, width-10, 15):
-        parts.extend([f'<circle cx="{x}" cy="9" r=".9" fill="{PINK}" opacity=".7"/>',
-                      f'<circle cx="{x}" cy="{height-9}" r=".9" fill="{PINK}" opacity=".7"/>'])
-    return parts
+    for index, row in enumerate(rows):
+        parts.append(svg_text(12, 43 + index * 29, "| " + row, 13))
+    parts.append(svg_text(12, height - 25, footer, 11, MUTED))
+    parts.extend(['</g>', '</svg>'])
+    return "\n".join(parts) + "\n"
+
+
+def ascii_bar(value, maximum, width):
+    filled = min(width, max(1, round(width * value / maximum))) if maximum else 0
+    return "#" * filled + "." * (width - filled)
 
 
 def generate(data):
@@ -183,56 +197,67 @@ def generate(data):
         ("OPEN PRs", data["search"]["issueCount"], GREEN),
     ]
 
-    overview = frame(720, 116, "Overview")
-    for index, (name, value, color) in enumerate(stats):
-        x = 28 + index * 137
-        overview.append(label(x, 65, name, 9, MUTED, 650))
-        overview.append(label(x, 94, f"{value:,}", 23, color, 650))
-        if index < len(stats)-1:
-            overview.append(f'<path d="M{x+116} 53 V98" stroke="{PURPLE}" opacity=".16"/>')
-    overview.append("</svg>")
+    overview = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="720" height="116" viewBox="0 0 720 116">',
+        '<rect width="720" height="116" fill="#101018"/>',
+        '<g font-family="monospace" xml:space="preserve">',
+        f'<g fill="{PINK}" font-size="13">',
+        svg_text(12, 18, "+--[ OVERVIEW ]-------------------------------------------------------------------------+", 13, PINK),
+        svg_text(12, 39, "|", 13, PINK),
+        svg_text(708, 39, "|", 13, PINK, "end"),
+        svg_text(12, 88, "+" + "-" * 87 + "+", 13, PINK),
+        '</g>',
+        '<g font-size="12" text-anchor="middle">',
+        f'<g fill="{PINK}">',
+    ]
+    positions = [81.6, 220.8, 360, 499.2, 638.4]
+    for (name, _, _), x in zip(stats, positions):
+        overview.append(svg_text(x, 39, name, 12, PINK, "middle"))
+    overview.extend(['</g>', '<g font-size="19" font-weight="bold">'])
+    for (_, value, color), x in zip(stats, positions):
+        overview.append(svg_text(x, 68, f"{value:,}", 19, color, "middle"))
+    overview.extend([
+        '</g>', '</g>',
+        svg_text(12, 108, "[ GITHUB PROFILE STATISTICS ]", 10, MUTED),
+        '</g>', '</svg>',
+    ])
 
     repository_stats, language_lines = repository_code_stats(nodes)
-    chart_height = max(150, 76 + len(repository_stats) * 27)
-    repo_chart = frame(720, chart_height, "Repository LOC")
-    chart_left, chart_right = 205, 650
-    max_lines = max((lines for _, lines in repository_stats), default=1)
-    for index, (repo_name, lines) in enumerate(repository_stats):
-        y = 60 + index * 27
-        bar_width =  max(2, (chart_right-chart_left) * lines / max_lines)
-        color = [PURPLE, BLUE, PINK, ORANGE, GREEN, "#7dcfff", "#f7768e"][index % 7]
-        repo_label = repo_name if len(repo_name) <= 25 else repo_name[:22] + "..."
-        repo_chart.append(label(25, y+10, repo_label, 10, FG, 550))
-        repo_chart.append(f'<rect x="{chart_left}" y="{y}" width="{chart_right-chart_left}" height="11" rx="5.5" fill="{PANEL}"/>')
-        repo_chart.append(f'<rect x="{chart_left}" y="{y}" width="{bar_width:.2f}" height="11" rx="5.5" fill="{color}"/>')
-        repo_chart.append(label(680, y+10, f"{lines:,}", 9, FG, 500, "end"))
-    if not repository_stats:
-        repo_chart.append(label(360, 92, "No source files found", 11, MUTED, 500, "middle"))
-    repo_chart.append("</svg>")
+    repo_max = max((lines for _, lines in repository_stats), default=1)
+    repo_rows = []
+    for name, lines in repository_stats:
+        safe_name = name if len(name) <= 27 else name[:24] + "..."
+        row = f"{safe_name:<27} [{ascii_bar(lines, repo_max, 40)}] {lines:>7,} |"
+        repo_rows.append(row)
+    repo_height = max(150, 76 + len(repo_rows) * 29)
+    repo_svg = ascii_card(
+        "REPOSITORY LOC",
+        repo_rows,
+        "[ TOP REPOSITORIES BY LINES OF CODE ]",
+        repo_height,
+    )
 
     entries = language_lines.most_common(7)
-    max_lines = max((amount for _, amount in entries), default=1)
-    palette = [PURPLE, BLUE, PINK, ORANGE, GREEN, "#7dcfff", "#f7768e"]
-    languages = frame(720, 205, "Languages · LOC")
-    for index, (name, amount) in enumerate(entries):
-        y = 67 + index * 18
-        percent = amount / max_lines * 100
-        languages.extend([
-            label(28, y+8, name, 10, FG, 550),
-            f'<rect x="150" y="{y-1}" width="500" height="9" rx="4.5" fill="{PANEL}"/>',
-            f'<rect x="150" y="{y-1}" width="{max(2, 500*percent/100):.2f}" height="9" rx="4.5" fill="{palette[index]}"/>',
-            label(680, y+8, f"{amount:,}", 9, FG, 500, "end"),
-        ])
-    languages.append("</svg>")
+    language_max = max((amount for _, amount in entries), default=1)
+    language_rows = []
+    for name, amount in entries:
+        row = f"{name:<11} [{ascii_bar(amount, language_max, 60)}] {amount:>7,} |"
+        language_rows.append(row)
+    language_svg = ascii_card(
+        "LANGUAGES / LOC",
+        language_rows,
+        "[ SOURCE: REPOSITORY LINE COUNTS ]",
+        max(227, 76 + len(language_rows) * 23),
+    )
 
     assets = ROOT / "assets"
     assets.mkdir(exist_ok=True)
     (assets / "github-stats.svg").write_text("\n".join(overview) + "\n", encoding="utf-8")
-    (assets / "top-languages.svg").write_text("\n".join(languages) + "\n", encoding="utf-8")
+    (assets / "top-languages.svg").write_text(language_svg, encoding="utf-8")
     activity_path = assets / "activity.svg"
     if activity_path.exists():
         activity_path.unlink()
-    (assets / "repo-lines.svg").write_text("\n".join(repo_chart) + "\n", encoding="utf-8")
+    (assets / "repo-lines.svg").write_text(repo_svg, encoding="utf-8")
 
 
 if __name__ == "__main__":
