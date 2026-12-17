@@ -91,7 +91,7 @@
 <table width="70%" align="center">
   <tr>
     <td align="center">
-      <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/card/mini/ookoukibob?theme=dark&v=1796785863939" alt="GitHub Roast 评分徽章" width="100%" /></a>
+      <a href="https://ghfind.com/u/ookoukibob?ref=badge"><img src="https://ghfind.com/api/card/mini/ookoukibob?theme=dark&v=1797497580000" alt="GitHub Roast 评分徽章" width="100%" /></a>
     </td>
   </tr>
   <tr>
