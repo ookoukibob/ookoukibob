@@ -5,7 +5,7 @@
 <text x="12" y="18" fill="#f2a7c5" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">+--[ REPOSITORY LOC ]-------------------------------------------------------------------------+</text>
 <text x="12" y="389" fill="#f2a7c5" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">+---------------------------------------------------------------------------------------+</text>
 </g>
-<text x="12" y="43" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| NPN_Public                  [########################################] 180,203 |</text>
+<text x="12" y="43" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| NPN_Public                  [########################################] 183,167 |</text>
 <text x="12" y="72" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| Neuropharmacology-Sandbox   [####################....................]  90,735 |</text>
 <text x="12" y="101" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| TextDeck                    [#####...................................]  24,770 |</text>
 <text x="12" y="130" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| General_Score               [###.....................................]  15,205 |</text>

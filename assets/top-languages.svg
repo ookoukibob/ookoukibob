@@ -6,7 +6,7 @@
 <text x="12" y="231" fill="#f2a7c5" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">+---------------------------------------------------------------------------------------+</text>
 </g>
 <text x="12" y="43" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| TypeScript  [############################################################] 192,372 |</text>
-<text x="12" y="66" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| Python      [############################................................]  90,508 |</text>
+<text x="12" y="66" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| Python      [#############################...............................]  93,472 |</text>
 <text x="12" y="89" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| JavaScript  [#####.......................................................]  14,816 |</text>
 <text x="12" y="112" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| C++         [###.........................................................]  10,163 |</text>
 <text x="12" y="135" fill="#e2e2ea" font-size="13" text-anchor="start" font-family="monospace" xml:space="preserve">| PowerShell  [###.........................................................]   8,917 |</text>
