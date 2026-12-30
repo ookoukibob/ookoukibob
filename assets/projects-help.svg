@@ -1,22 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="278" viewBox="0 0 720 278">
-<rect width="720" height="278" rx="3" fill="#101018"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="600" viewBox="0 0 720 600">
+<rect width="720" height="600" rx="3" fill="#101018"/>
 <g font-family="monospace" xml:space="preserve">
  <text x="18" y="27" fill="#f2a7c5" font-size="14">$ projects --help</text>
  <text x="18" y="58" fill="#f2a7c5" font-size="12" font-weight="bold">AVAILABLE PROJECTS</text>
- <text x="18" y="88" fill="#f2a7c5" font-size="13">sandbox</text>
- <text x="146" y="88" fill="#e2e2ea" font-size="13">Neuropharmacology Sandbox</text>
- <text x="146" y="108" fill="#a9a9b8" font-size="11">Pharmacology calculations, PK/PD models, and data provenance.</text>
- <text x="146" y="128" fill="#f2a7c5" font-size="11">SOURCE</text>
- <text x="205" y="128" fill="#f2a7c5" font-size="11">·</text>
- <text x="218" y="128" fill="#f2a7c5" font-size="11">LIVE DEMO</text>
- <text x="18" y="159" fill="#f2a7c5" font-size="13">metronome</text>
- <text x="146" y="159" fill="#e2e2ea" font-size="13">Polyrhythmic Metronome</text>
- <text x="146" y="179" fill="#a9a9b8" font-size="11">An offline metronome for unreasonable time signatures.</text>
- <text x="146" y="199" fill="#f2a7c5" font-size="11">SOURCE</text>
- <text x="205" y="199" fill="#f2a7c5" font-size="11">·</text>
- <text x="218" y="199" fill="#f2a7c5" font-size="11">LIVE DEMO</text>
- <text x="18" y="230" fill="#f2a7c5" font-size="13">textdeck</text>
- <text x="146" y="230" fill="#e2e2ea" font-size="13">TextDeck</text>
- <text x="146" y="250" fill="#a9a9b8" font-size="11">Windows text input via SendInput, virtual HID, and ESP32-S3.</text>
- <text x="146" y="269" fill="#f2a7c5" font-size="11">SOURCE</text>
+ <text x="18" y="88" fill="#f2a7c5" font-size="13">doctor-sim</text>
+ <text x="146" y="88" fill="#e2e2ea" font-size="13">Doctor Simulator</text>
+ <text x="146" y="108" fill="#a9a9b8" font-size="11">Browser-based hospital shift simulation; 17 specialties, 2,032 cases.</text>
+ <text x="146" y="128" fill="#f2a7c5" font-size="11">UPSTREAM</text>
+ <text x="218" y="128" fill="#f2a7c5" font-size="11">·</text>
+ <text x="232" y="128" fill="#f2a7c5" font-size="11">PLAY</text>
+ <text x="18" y="153" fill="#f2a7c5" font-size="13">general-score</text>
+ <text x="146" y="153" fill="#e2e2ea" font-size="13">General Score</text>
+ <text x="146" y="173" fill="#a9a9b8" font-size="11">Interactive notation editor with staff, jianpu, and TAB projections.</text>
+ <text x="146" y="193" fill="#f2a7c5" font-size="11">SOURCE</text>
+ <text x="18" y="218" fill="#f2a7c5" font-size="13">ascii-image</text>
+ <text x="146" y="218" fill="#e2e2ea" font-size="13">ASCII_Image</text>
+ <text x="146" y="238" fill="#a9a9b8" font-size="11">Local-first image/video to colored ASCII art; desktop GUI and CLI.</text>
+ <text x="146" y="258" fill="#f2a7c5" font-size="11">SOURCE</text>
+ <text x="18" y="283" fill="#f2a7c5" font-size="13">textdeck</text>
+ <text x="146" y="283" fill="#e2e2ea" font-size="13">TextDeck</text>
+ <text x="146" y="303" fill="#a9a9b8" font-size="11">Windows text input via SendInput, virtual HID, and ESP32-S3.</text>
+ <text x="146" y="323" fill="#f2a7c5" font-size="11">SOURCE</text>
+ <text x="18" y="348" fill="#f2a7c5" font-size="13">sandbox</text>
+ <text x="146" y="348" fill="#e2e2ea" font-size="13">Neuropharmacology Sandbox</text>
+ <text x="146" y="368" fill="#a9a9b8" font-size="11">Reproducible pharmacology calculations, PK/PD models, and provenance.</text>
+ <text x="146" y="388" fill="#f2a7c5" font-size="11">SOURCE</text>
+ <text x="205" y="388" fill="#f2a7c5" font-size="11">·</text>
+ <text x="218" y="388" fill="#f2a7c5" font-size="11">DEMO</text>
+ <text x="18" y="413" fill="#f2a7c5" font-size="13">metronome</text>
+ <text x="146" y="413" fill="#e2e2ea" font-size="13">Polyrhythmic Metronome</text>
+ <text x="146" y="433" fill="#a9a9b8" font-size="11">An offline metronome for arbitrary meters and polyrhythms.</text>
+ <text x="146" y="453" fill="#f2a7c5" font-size="11">SOURCE</text>
+ <text x="205" y="453" fill="#f2a7c5" font-size="11">·</text>
+ <text x="218" y="453" fill="#f2a7c5" font-size="11">LIVE DEMO</text>
+ <text x="18" y="478" fill="#f2a7c5" font-size="13">grid-gif</text>
+ <text x="146" y="478" fill="#e2e2ea" font-size="13">Contribution Grid GIF</text>
+ <text x="146" y="498" fill="#a9a9b8" font-size="11">Render videos as animated GitHub contribution-grid GIFs.</text>
+ <text x="146" y="518" fill="#f2a7c5" font-size="11">SOURCE</text>
+ <text x="18" y="543" fill="#f2a7c5" font-size="13">dosewiki</text>
+ <text x="146" y="543" fill="#e2e2ea" font-size="13">DoseWiki / psydrugs.org</text>
+ <text x="146" y="563" fill="#a9a9b8" font-size="11">Archived upstream drug-information wiki.</text>
+ <text x="146" y="583" fill="#f2a7c5" font-size="11">ARCHIVED UPSTREAM</text>
+ <text x="270" y="583" fill="#f2a7c5" font-size="11">·</text>
+ <text x="283" y="583" fill="#f2a7c5" font-size="11">WEBSITE</text>
 </g></svg>
