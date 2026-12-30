@@ -70,6 +70,22 @@
 
 <table align="center">
   <tr>
+    <td><code>├── Doctor Simulator</code></td>
+    <td><sub><code><a href="https://github.com/tianxiao123456/doctor-simulator">[ UPSTREAM · CONTRIBUTOR ]</a> · <a href="https://doctor-simulator.tianxiao0502.workers.dev/">[ PLAY ]</a></code></sub></td>
+  </tr>
+  <tr>
+    <td><code>├── General Score</code></td>
+    <td><sub><code><a href="https://github.com/ookoukibob/General_Score">[ SOURCE ]</a></code></sub></td>
+  </tr>
+  <tr>
+    <td><code>├── ASCII_Image</code></td>
+    <td><sub><code><a href="https://github.com/ookoukibob/ASCII_Image">[ SOURCE ]</a></code></sub></td>
+  </tr>
+  <tr>
+    <td><code>├── TextDeck</code></td>
+    <td><sub><code><a href="https://github.com/ookoukibob/TextDeck">[ SOURCE ]</a></code></sub></td>
+  </tr>
+  <tr>
     <td><code>├── Neuropharmacology Sandbox</code></td>
     <td><sub><code><a href="https://github.com/ookoukibob/Neuropharmacology-Sandbox">[ SOURCE ]</a> · <a href="https://neuropharmacology-sandbox.pages.dev/">[ DEMO ]</a></code></sub></td>
   </tr>
@@ -78,8 +94,12 @@
     <td><sub><code><a href="https://github.com/ookoukibob/polyrhythmic-metronome">[ SOURCE ]</a> · <a href="https://polyrhythmic-metronome.pages.dev/">[ DEMO ]</a></code></sub></td>
   </tr>
   <tr>
-    <td><code>└── TextDeck</code></td>
-    <td><sub><code><a href="https://github.com/ookoukibob/TextDeck">[ SOURCE ]</a></code></sub></td>
+    <td><code>├── Contribution Grid GIF</code></td>
+    <td><sub><code><a href="https://github.com/ookoukibob/Contribution-Grid-GIF">[ SOURCE ]</a></code></sub></td>
+  </tr>
+  <tr>
+    <td><code>└── DoseWiki / psydrugs.org</code></td>
+    <td><sub><code><a href="https://github.com/Antaresvy/archived-dosewiki">[ ARCHIVED UPSTREAM ]</a> · <a href="https://psydrugs.org/">[ WEBSITE ]</a></code></sub></td>
   </tr>
 </table>
 
